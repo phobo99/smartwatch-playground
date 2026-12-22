@@ -1,141 +1,141 @@
 # Mac Link
 
-App cho Amazfit Bip 6 nối với Mac qua điện thoại: xem lệnh nào vừa chạy xong, cuộc họp tiếp theo trong Lịch, điều khiển vài việc trên Mac, xem và đánh dấu danh sách, ghi chú nhanh.
+An app for the Amazfit Bip 6 that connects to your Mac through your phone: see which commands just finished, the next meeting in Calendar, control a few things on the Mac, view and check off lists, and take quick notes.
 
 ```
-Mac (node mac/server.mjs, cổng 8788) <- điện thoại (app Zepp) <- đồng hồ
+Mac (node mac/server.mjs, port 8788) <- phone (Zepp app) <- watch
 ```
 
-Đồng hồ không nói chuyện trực tiếp với Mac. App chỉ hỏi Mac khi đang mở (mặc định 15 giây một lần); đóng app là thôi hỏi và thôi rung.
+The watch doesn't talk to the Mac directly. The app only polls the Mac while it is open (every 15 seconds by default); close the app and it stops polling and stops vibrating.
 
-## Màn hình
+## Screens
 
-Vuốt dọc để đổi màn, chấm bên phải cho biết đang ở màn nào. Vuốt phải để quay lại.
+Swipe up/down to change screens; the dots on the right show which screen you're on. Swipe right to go back.
 
-| Màn | Có gì |
+| Screen | What's there |
 |---|---|
-| Việc chạy xong | 4 lệnh mới nhất: ✓ xong hoặc ✗ lỗi (mã thoát), thời gian chạy, giờ xong |
-| Lịch hôm nay | Cuộc họp kế tiếp: tên, giờ, số phút còn lại (đang họp thì là phút còn lại của cuộc họp), và 3 cuộc sau đó |
-| Điều khiển Mac | Khoá màn hình, tắt màn hình, tắt/bật tiếng, phát/dừng, nhỏ hơn, to hơn. Khoá và tắt màn hình phải bấm xác nhận |
-| Danh sách | Tối đa 4 danh sách; bấm để mở, bấm từng dòng để đánh dấu hoặc bỏ đánh dấu |
-| Ghi nhanh | 4 câu có sẵn: Gọi lại, Xem lại PR, Mua đồ, Ý tưởng. Bấm là ghi vào `notes.md` trên Mac kèm giờ |
-| Kết nối | Trạng thái, lần cuối tốt, số lỗi liên tiếp, nút **Làm mới** và **Cài đặt** |
+| `Việc chạy xong` (Finished jobs) | The 4 latest commands: ✓ done or ✗ failed (exit code), running time, finish time |
+| `Lịch hôm nay` (Today's calendar) | The next meeting: title, time, minutes remaining (during a meeting, the minutes left in that meeting), and the 3 meetings after it |
+| `Điều khiển Mac` (Mac control) | Lock screen, turn off display, mute/unmute, play/pause, volume down, volume up. Lock screen and turn off display need a confirmation tap |
+| `Danh sách` (Lists) | Up to 4 lists; tap to open, tap each line to check or uncheck it |
+| `Ghi nhanh` (Quick note) | 4 preset phrases: `Gọi lại` (Call back), `Xem lại PR` (Review PR), `Mua đồ` (Shopping), `Ý tưởng` (Idea). Tapping one writes it to `notes.md` on the Mac with the time |
+| `Kết nối` (Connection) | Status, last success, consecutive errors, and the **`Làm mới`** (Refresh) and **`Cài đặt`** (Settings) buttons |
 
-**Widget** (vuốt ngang từ mặt đồng hồ): đếm ngược tới cuộc họp kế tiếp, lệnh xong gần nhất, âm lượng, và số liệu cũ bao lâu. Widget không tự hỏi Mac được; nó dùng số app lưu lần cuối, chỉ phần đếm ngược chạy theo đồng hồ. Chạm để mở app.
+**Widget** (swipe sideways from the watch face): countdown to the next meeting, the latest finished command, volume, and how old the data is. The widget can't poll the Mac on its own; it uses the numbers the app saved last, and only the countdown follows the clock. Tap to open the app.
 
-**Cài đặt** trên đồng hồ: hỏi Mac mỗi 10/15/30/60 giây; rung khi việc chạy xong: mọi việc, chỉ khi lỗi, hoặc tắt. Lần mở app đầu tiên không rung cho các việc cũ.
+**`Cài đặt`** on the watch: poll the Mac every 10/15/30/60 seconds; vibrate when a job finishes: for every job, only on failure, or off. The first time you open the app, it doesn't vibrate for old jobs.
 
-## 1. Chạy server trên Mac
+## 1. Run the server on the Mac
 
-Cần Node 24.
+Requires Node 24.
 
 ```
-node mac/server.mjs          # chỉ máy này (127.0.0.1)
-node mac/server.mjs --lan    # mở cho mạng LAN, in ra URL để dùng
+node mac/server.mjs          # this machine only (127.0.0.1)
+node mac/server.mjs --lan    # open to the LAN, prints the URL to use
 ```
 
-Lần đầu server in token; sau đó token nằm trong `~/.mac-link/token` (quyền 0600). Đổi token: xoá file đó rồi chạy lại. Đổi cổng: `--port=9000`. Ctrl+C để dừng. Server không tự chạy khi khởi động máy; muốn vậy thì tự thêm vào công cụ bạn thích.
+The first time, the server prints a token; after that the token is in `~/.mac-link/token` (permissions 0600). To change the token: delete that file and restart. To change the port: `--port=9000`. Ctrl+C to stop. The server doesn't start on its own when the machine boots; if you want that, add it to whatever tool you prefer.
 
-Thư mục dữ liệu là `~/.mac-link` (đặt `MAC_LINK_DIR` để dùng chỗ khác):
+The data folder is `~/.mac-link` (set `MAC_LINK_DIR` to use a different location):
 
-| File | Là gì |
+| File | What it is |
 |---|---|
-| `token` | Do server tạo |
-| `jobs.jsonl` | Các lệnh đã chạy xong (giữ khoảng 50 dòng gần nhất) |
-| `lists/<tên>.json` | Các danh sách |
-| `notes.md` | Ghi chú từ đồng hồ |
-| `ntfy` | Không có sẵn. Chỉ khi bạn tự tạo (xem dưới) |
+| `token` | Created by the server |
+| `jobs.jsonl` | Commands that have finished (keeps about the 50 most recent lines) |
+| `lists/<tên>.json` | The lists |
+| `notes.md` | Notes from the watch |
+| `ntfy` | Not there by default. Only if you create it yourself (see below) |
 
-## 2. Cài app và nhập cấu hình
+## 2. Install the app and enter the settings
 
-`npm ci`, rồi `zeus preview` và quét QR như các app khác. Trong app Zepp, mở cài đặt của Mac Link, nhập URL (dòng `URL` server in ra) và token.
+`npm ci`, then `zeus preview` and scan the QR code as with the other apps. In the Zepp app, open Mac Link's settings and enter the URL (the `URL` line the server prints) and the token.
 
-## Việc chạy xong
+## Finished jobs
 
 ```
 node mac/notify.mjs -- npm test
 node mac/notify.mjs --name=build -- zsh -c 'npm run build && npm test'
 ```
 
-Lệnh chạy bình thường trong Terminal; xong thì ghi lại tên, thời gian, mã thoát, và `notify.mjs` thoát với đúng mã của lệnh. Tên mặc định chỉ là 2 từ đầu (`npm test`) để tham số như token không bị gửi đi; muốn tên khác thì dùng `--name=`. Lệnh chạy không qua shell, nên alias, hàm shell, `&&` hay `|` cần bọc trong `zsh -c '...'`.
+The command runs normally in Terminal; when it finishes, its name, running time and exit code are recorded, and `notify.mjs` exits with the command's exact exit code. The default name is only the first 2 words (`npm test`) so that arguments such as tokens aren't sent anywhere; for a different name, use `--name=`. The command doesn't run through a shell, so aliases, shell functions, `&&` or `|` need to be wrapped in `zsh -c '...'`.
 
-Hàm gọn cho `~/.zshrc` (sửa đường dẫn cho đúng):
+A short function for `~/.zshrc` (fix the path):
 
 ```zsh
 xong() { node /path/to/smartwatch-playground/mac-link/mac/notify.mjs -- "$@"; }
-# dùng: xong cargo build
+# usage: xong cargo build
 ```
 
-### Đẩy thông báo qua ntfy (tuỳ chọn, mặc định tắt)
+### Push notifications through ntfy (optional, off by default)
 
-[ntfy](https://ntfy.sh) là **dịch vụ bên ngoài**: tin nhắn đi qua server của họ (hoặc server ntfy bạn tự dựng) tới app ntfy trên điện thoại, kể cả khi app đồng hồ đang đóng. Ai biết tên topic đều đọc được tin, nên đặt tên khó đoán.
+[ntfy](https://ntfy.sh) is an **external service**: messages go through their server (or an ntfy server you host yourself) to the ntfy app on your phone, even when the watch app is closed. Anyone who knows the topic name can read the messages, so pick a name that's hard to guess.
 
-Bật: tự tạo file chứa đúng một URL topic:
+To turn it on, create a file that contains exactly one topic URL:
 
 ```
 echo 'https://ntfy.sh/ten-topic-kho-doan' > ~/.mac-link/ntfy
 ```
 
-Chỉ gửi một dòng: `Xong: <tên> (<thời gian>)` hoặc `Lỗi: <tên> (<thời gian>)`. Không gửi gì khác. Xoá file là tắt. ntfy lỗi hay không tới được thì lệnh vẫn xong như thường.
+It only sends one line: `Xong: <tên> (<thời gian>)` or `Lỗi: <tên> (<thời gian>)`. Nothing else is sent. Delete the file to turn it off. If ntfy fails or can't be reached, the command still finishes as usual.
 
-## Lịch
+## Calendar
 
-Đọc lịch của macOS qua EventKit (`mac/calendar.jxa.js`), chỉ đọc. Chỉ lấy tên, giờ bắt đầu và kết thúc của các cuộc họp có giờ còn lại hôm nay; không lấy người tham dự, ghi chú, địa điểm hay link. Đọc lại tối đa mỗi phút.
+Reads the macOS calendar through EventKit (`mac/calendar.jxa.js`), read-only. It only takes the title, start time and end time of timed meetings still left today; it doesn't take attendees, notes, locations or links. It re-reads at most once a minute.
 
-Lần đầu macOS sẽ hỏi quyền Lịch cho app đang chạy server (Terminal, iTerm...). Cách dễ nhất: chạy một lần trong Terminal rồi bấm **Cho phép**:
+The first time, macOS asks for Calendar permission for the app running the server (Terminal, iTerm...). The easiest way: run this once in Terminal and click **Allow**:
 
 ```
 node mac/calendar.mjs
 ```
 
-Đồng hồ báo **Chưa có quyền Lịch** thì vào Cài đặt hệ thống › Quyền riêng tư & Bảo mật › Lịch, bật **Toàn quyền** cho Terminal, rồi chạy lại server.
+If the watch shows **`Chưa có quyền Lịch`** (No Calendar permission), go to System Settings › Privacy & Security › Calendars, turn on **Full Access** for Terminal, then restart the server.
 
-## Điều khiển Mac
+## Mac control
 
-Chỉ có đúng 7 việc trong `mac/control.mjs`; mỗi việc là lệnh cố định, không qua shell, không lấy chữ nào từ yêu cầu. Lệnh lạ bị từ chối ở cả điện thoại lẫn Mac.
+There are exactly 7 actions in `mac/control.mjs`; each one is a fixed command, doesn't go through a shell, and takes no text from the request. Unknown commands are rejected on both the phone and the Mac.
 
-| Nút | Cách làm | Cần quyền |
+| Button | How it works | Permission needed |
 |---|---|---|
-| Khoá màn hình | Khoá của macOS; nếu không được thì phím Ctrl+Cmd+Q | Có thể cần Trợ năng |
-| Tắt màn hình | `pmset displaysleepnow` | Không |
-| Tắt / bật tiếng, nhỏ hơn, to hơn | `set volume` của AppleScript | Không |
-| Phát / dừng | Giả lập phím Play/Pause (mọi trình phát, kể cả YouTube) | Trợ năng |
+| Lock screen | macOS lock; if that fails, the Ctrl+Cmd+Q shortcut | May need Accessibility |
+| Turn off display | `pmset displaysleepnow` | No |
+| Mute / unmute, volume down, volume up | AppleScript `set volume` | No |
+| Play / pause | Simulates the Play/Pause key (any player, including YouTube) | Accessibility |
 
-Đồng hồ báo **Mac chưa cho phép** thì vào Cài đặt hệ thống › Quyền riêng tư & Bảo mật › Trợ năng, bật cho Terminal (app chạy server).
+If the watch shows **`Mac chưa cho phép`** (Mac hasn't allowed it), go to System Settings › Privacy & Security › Accessibility and turn it on for Terminal (the app running the server).
 
-## Danh sách và ghi chú
+## Lists and notes
 
 ```
 node mac/list.mjs add đi-chợ Sữa tươi
-node mac/list.mjs remove đi-chợ 2          # theo số thứ tự, hoặc theo chữ
-node mac/list.mjs clear đi-chợ --done      # bỏ các dòng đã đánh dấu; không có --done là xoá hết
+node mac/list.mjs remove đi-chợ 2          # by position number, or by text
+node mac/list.mjs clear đi-chợ --done      # remove checked lines; without --done it deletes everything
 node mac/list.mjs show [đi-chợ]
 ```
 
-Hoặc tự viết file `~/.mac-link/lists/đi-chợ.json`: `["Sữa", "Trứng"]` hoặc `[{"text": "Sữa", "done": true}]`. Tên danh sách chỉ gồm chữ, số, `-` và `_` (tối đa 24); trên đồng hồ `đi-chợ` hiện là "Đi chợ". Tối đa 4 danh sách, mỗi danh sách 40 dòng, mỗi dòng 60 ký tự.
+Or write the file `~/.mac-link/lists/đi-chợ.json` yourself: `["Sữa", "Trứng"]` or `[{"text": "Sữa", "done": true}]`. List names may only contain letters, digits, `-` and `_` (up to 24); on the watch, `đi-chợ` shows as `Đi chợ`. Up to 4 lists, 40 lines per list, 60 characters per line.
 
-Ghi nhanh thêm một dòng vào `~/.mac-link/notes.md`, ví dụ `- 2026-12-22 14:05 Gọi lại`.
+A quick note adds one line to `~/.mac-link/notes.md`, for example `- 2026-12-22 14:05 Gọi lại`.
 
-## Lỗi trên đồng hồ
+## Errors on the watch
 
-| Đồng hồ báo | Nghĩa là |
+| Watch shows | Meaning |
 |---|---|
-| Chưa cấu hình | Thiếu URL hoặc token |
-| Sai token | Tới được server, token không khớp |
-| Không tới được Mac | Server tắt, sai URL, khác Wi-Fi, hoặc điện thoại chặn http |
-| Mac không trả lời | Hết giờ chờ: Mac ngủ, sai IP hoặc tường lửa |
-| Phản hồi lạ | Có trả lời nhưng không phải server này |
-| Mất kết nối điện thoại | Đồng hồ không hỏi được app Zepp |
+| `Chưa cấu hình` (Not configured) | URL or token is missing |
+| `Sai token` (Wrong token) | The server was reached, but the token doesn't match |
+| `Không tới được Mac` (Can't reach Mac) | Server is off, wrong URL, different Wi-Fi, or the phone blocks http |
+| `Mac không trả lời` (Mac not responding) | Timed out: the Mac is asleep, wrong IP, or a firewall |
+| `Phản hồi lạ` (Unexpected response) | Something answered, but it isn't this server |
+| `Mất kết nối điện thoại` (Lost phone connection) | The watch can't reach the Zepp app |
 
-Khi lỗi, các màn vẫn hiện số cũ kèm giờ lấy.
+When there's an error, the screens still show the old numbers along with the time they were fetched.
 
-## Giới hạn
+## Limitations
 
-- Chỉ cập nhật và rung khi app đang mở; muốn biết khi app đóng thì dùng ntfy.
-- http trong LAN không mã hoá: ai cùng mạng có thể bắt được token. Chỉ dùng ở mạng tin tưởng, hoặc qua Tailscale (https).
-- Lịch chỉ có cuộc họp có giờ của hôm nay; sự kiện cả ngày bị bỏ qua.
-- Đánh dấu danh sách khớp theo chữ: hai dòng giống hệt nhau thì dòng đầu được đánh dấu trước.
+- It only updates and vibrates while the app is open; to find out while the app is closed, use ntfy.
+- http on the LAN is unencrypted: anyone on the same network can capture the token. Only use it on a trusted network, or through Tailscale (https).
+- The calendar only has today's timed meetings; all-day events are skipped.
+- Checking off list items matches by text: if two lines are identical, the first one gets checked first.
 
-## Kiểm thử
+## Testing
 
-`npm test`. Test dùng thư mục tạm, server ntfy giả, lịch giả và lệnh điều khiển giả; không đụng `~/.mac-link`, Lịch hay âm lượng thật.
+`npm test`. The tests use a temp folder, a fake ntfy server, a fake calendar and fake control commands; they don't touch `~/.mac-link`, the real Calendar, or the real volume.

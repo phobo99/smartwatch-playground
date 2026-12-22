@@ -1,67 +1,67 @@
-# Lịch Âm cho Amazfit Bip 6
+# Lịch Âm (Lunar Calendar) for Amazfit Bip 6
 
-Lịch âm Việt Nam (UTC+7), tính ngay trên đồng hồ, không cần mạng hay điện thoại. Cần Zepp OS API 3.0 trở lên.
+Vietnamese lunar calendar (UTC+7), calculated right on the watch, with no network or phone needed. Requires Zepp OS API 3.0 or later.
 
-## Màn hình và thao tác
+## Screens and controls
 
-Vuốt dọc để đổi màn hình ở trang chính. Vuốt sang phải để quay lại.
+Swipe vertically to change screens on the main page. Swipe right to go back.
 
-| Màn hình | Nội dung |
+| Screen | Content |
 |---|---|
-| Hôm nay | Ngày dương, ngày âm, can chi năm/tháng/ngày, tiết khí, giờ hoàng đạo (giờ hiện tại màu vàng) |
-| Việc hôm nay | Thẻ "Chuẩn bị" (việc của hôm nay hoặc ngày mai, đã xong mấy việc) và thẻ "Gọi về nhà" (ai đã quá hạn). Chạm thẻ để mở |
-| Sắp tới | Đếm ngược tới mùng 1, rằm, Tết và 3 sự kiện gần nhất. Chạm để xem ngày, "Cả năm" để xem hết |
-| Tiện ích | Lịch tháng, Đổi ngày, Sự kiện của tôi, Nhắc nhở |
-| Lịch tháng | `<` `>` đổi tháng; cuộn xuống để đổi năm hoặc về hôm nay. Chạm một ngày để xem chi tiết |
-| Chi tiết ngày | Ngày âm, can chi, tiết khí, giờ hoàng đạo, ngày lễ, còn bao nhiêu ngày, việc cần chuẩn bị (chạm để đánh dấu). "Thêm sự kiện" lấy sẵn ngày âm đó |
-| Việc hôm nay | Danh sách việc của hôm nay và ngày mai, chạm để đánh dấu; người cần gọi với nút "Vừa gọi". "Sửa danh sách" ở cuối |
-| Gọi về nhà | Mỗi người: đã bao lâu chưa gọi, màu vàng khi đến hạn, đỏ khi quá hạn. "Vừa gọi" ghi hôm nay; chạm lần nữa ("Hoàn tác") để bỏ. Chạm tên để sửa |
-| Đổi ngày | Chạm nút trên cùng để đổi chiều dương/âm. Năm 1900 đến 2100, có tháng nhuận |
-| Widget vuốt | Hôm nay và 3 dòng: việc còn lại, người cần gọi (nếu có), rồi các sự kiện gần nhất |
+| `Hôm nay` (Today) | Solar date, lunar date, can chi (stem-branch) of the year/month/day, tiết khí (solar term), giờ hoàng đạo (auspicious hours; the current hour is yellow) |
+| `Việc hôm nay` (Today's tasks) | The `Chuẩn bị` (Prepare) card (tasks for today or tomorrow, how many are done) and the `Gọi về nhà` (Call home) card (who is overdue). Tap a card to open it |
+| `Sắp tới` (Upcoming) | Countdown to mùng 1 (1st day of the lunar month), rằm (full moon, 15th day), Tết (Lunar New Year) and the 3 nearest events. Tap to see the day, `Cả năm` (Whole year) to see them all |
+| `Tiện ích` (Tools) | `Lịch tháng`, `Đổi ngày`, `Sự kiện của tôi`, `Nhắc nhở` |
+| `Lịch tháng` (Month calendar) | `<` `>` change month; scroll down to change year or go back to today. Tap a day to see its details |
+| Day detail | Lunar date, can chi, tiết khí, giờ hoàng đạo, holidays, how many days are left, tasks to prepare (tap to tick). `Thêm sự kiện` (Add event) pre-fills that lunar date |
+| `Việc hôm nay` (Today's tasks) | List of tasks for today and tomorrow, tap to tick; people to call with a `Vừa gọi` (Just called) button. `Sửa danh sách` (Edit list) at the bottom |
+| `Gọi về nhà` (Call home) | For each person: how long since the last call, yellow when due, red when overdue. `Vừa gọi` records today; tap again (`Hoàn tác`, Undo) to remove it. Tap a name to edit |
+| `Đổi ngày` (Convert date) | Tap the top button to switch between solar-to-lunar and lunar-to-solar. Years 1900 to 2100, leap months included |
+| Swipe widget | Today and 3 lines: remaining tasks, people to call (if any), then the nearest events |
 
-## Sự kiện của tôi
+## `Sự kiện của tôi` (My events)
 
-Tối đa 12 sự kiện âm lịch, lặp lại mỗi năm. Chọn loại (giỗ, sinh nhật...), người, ngày, tháng.
+Up to 12 lunar events, repeating every year. Pick the type (giỗ (death anniversary), sinh nhật (birthday)...), person, day, and month.
 
-- Năm có tháng nhuận: tính theo tháng thường, không lặp lại ở tháng nhuận.
-- Ngày 30 mà tháng chỉ có 29 ngày: tính vào ngày 29. Giao thừa cũng theo quy tắc này.
+- Years with a leap month: the event follows the regular month and does not repeat in the leap month.
+- Day 30 in a month that has only 29 days: it falls on day 29. Giao thừa (New Year's Eve) follows the same rule.
 
-Đây là cách làm phổ biến; nếu gia đình bạn có lệ khác, hãy đặt ngày theo lệ đó.
+This is the common practice; if your family has a different custom, set the date according to that custom.
 
-## Việc cần chuẩn bị
+## Tasks to prepare
 
-Mùng 1 và rằm có sẵn: Mua hoa, Mua hoa quả, Thắp hương. Mỗi sự kiện của tôi có danh sách riêng, mặc định theo loại (giỗ: thêm Nấu cỗ, Mời họ hàng; sinh nhật: Mua quà, Mua bánh kem, Gọi điện chúc; việc nhà: trống).
+Mùng 1 and rằm come with: `Mua hoa` (Buy flowers), `Mua hoa quả` (Buy fruit), `Thắp hương` (Burn incense). Each of my events has its own list, defaulting by type (giỗ: adds `Nấu cỗ` (Cook the feast), `Mời họ hàng` (Invite relatives); sinh nhật: `Mua quà` (Buy a gift), `Mua bánh kem` (Buy a cake), `Gọi điện chúc` (Call to congratulate); việc nhà (household): empty).
 
-Sửa ở Việc hôm nay > Sửa danh sách, hoặc nút "Việc chuẩn bị" khi sửa sự kiện. Đồng hồ không gõ chữ được nên chỉ bật/tắt từ 23 việc có sẵn, tối đa 8 việc một danh sách. Tắt hết là không có danh sách.
+Edit in `Việc hôm nay` > `Sửa danh sách`, or with the `Việc chuẩn bị` (Prep tasks) button when editing an event. The watch cannot type text, so you can only toggle from 23 built-in tasks, up to 8 tasks per list. Turning all of them off means no list.
 
-Mỗi lần mùng 1, rằm, giỗ... có dấu tích riêng: lần sau bắt đầu lại từ đầu. Chỉ đánh dấu được hôm nay và các ngày tới. Lời nhắc ghi kèm các việc chưa đánh dấu lúc nhắc.
+Each occurrence of mùng 1, rằm, giỗ... has its own ticks: the next time starts over from scratch. You can only tick today and upcoming days. A reminder includes the tasks not yet ticked at the time of the reminder.
 
-## Gọi về nhà
+## `Gọi về nhà` (Call home)
 
-Tối đa 6 người (Bố mẹ, Bố, Mẹ, Ông bà, Anh, Chị, Em, Vợ, Chồng, Con, Bạn...), mỗi người gọi 3, 7, 14 hoặc 30 ngày một lần. Khi thêm có thể chọn lần gọi cuối (hôm nay đến 30 ngày trước). App chỉ ghi nhớ, không gọi điện.
+Up to 6 people (`Bố mẹ` (Parents), `Bố` (Dad), `Mẹ` (Mom), `Ông bà` (Grandparents), `Anh` (Older brother), `Chị` (Older sister), `Em` (Younger sibling), `Vợ` (Wife), `Chồng` (Husband), `Con` (Child), `Bạn` (Friend)...), each called once every 3, 7, 14 or 30 days. When adding someone you can choose the last call (from today to 30 days ago). The app only keeps track; it does not make calls.
 
-## Nhắc nhở
+## `Nhắc nhở` (Reminders)
 
-Mặc định tắt. Mỗi mục (mùng 1, rằm, ngày lễ, của tôi) chọn: tắt, tối hôm trước, sáng hôm đó, hoặc cả hai. Giờ tối 18 đến 22, giờ sáng 5 đến 9.
+Off by default. Each item (mùng 1, rằm, holidays, mine) can be set to: `tắt` (off), `tối hôm trước` (the evening before), `sáng hôm đó` (that morning), or both. Evening time 18 to 22, morning time 5 to 9.
 
-"Gọi nhà": tắt, lúc tối hoặc lúc sáng. Nhắc một lần vào ngày đến hạn (quá hạn thì nhắc ngay lần tới), chung lượt với các nhắc khác.
+`Gọi nhà` (Call home): off, in the evening, or in the morning. It reminds once on the due day (if overdue, it reminds at the next slot), sharing the slot with the other reminders.
 
-App đặt tối đa **20 lần nhắc gần nhất** và đặt lại mỗi ngày khi bạn mở app. Bật hết mọi mục thì 20 lần đủ khoảng 2 tháng; lần nhắc cuối sẽ nhắc bạn mở app. Đổi múi giờ hoặc giờ đồng hồ thì vào Nhắc nhở, chạm một mục để đặt lại.
+The app schedules at most **the 20 nearest reminders** and reschedules them every day you open the app. With every item turned on, 20 reminders last about 2 months; the last reminder will remind you to open the app. If you change the time zone or the watch time, go to `Nhắc nhở` and tap an item to reschedule.
 
-Dữ liệu bản 3.0 giữ nguyên; bản 3.1 thêm `prep`, `ticks`, `calls` và đặt lại lịch nhắc ở lần mở app đầu tiên.
+Data from version 3.0 is kept; version 3.1 adds `prep`, `ticks`, `calls` and reschedules reminders the first time the app is opened.
 
-## Nguồn và giới hạn
+## Sources and limits
 
-- Thuật toán của Hồ Ngọc Đức. Test đối chiếu với Đài thiên văn Hồng Kông và xemlicham.com (xem `test/reference.mjs`).
-- Ngày can chi đổi lúc 0 giờ, không đổi lúc 23 giờ.
-- 24/11 là ngày nghỉ từ 2026, 27/7 từ 2027. App không tính nghỉ bù và ngày hoán đổi.
-- Giờ hoàng đạo là nội dung dân gian, chỉ để tham khảo.
+- Algorithm by Hồ Ngọc Đức. Tests are checked against the Hong Kong Observatory and xemlicham.com (see `test/reference.mjs`).
+- The can chi day changes at 0:00, not at 23:00.
+- 24/11 is a day off from 2026, 27/7 from 2027. The app does not account for compensatory days off or swapped days.
+- Giờ hoàng đạo is folk content, for reference only.
 
-## Phát triển
+## Development
 
 ```
-npm test                       # test
-npm run assets                 # vẽ lại icon, preview (macOS)
-node ../design/mockups.mjs lunar-calendar DIR # thêm ảnh mọi màn hình vào DIR
-npm run preview                # cài lên đồng hồ
+npm test                       # tests
+npm run assets                 # redraw icons, preview (macOS)
+node ../design/mockups.mjs lunar-calendar DIR # add images of every screen to DIR
+npm run preview                # install on the watch
 ```

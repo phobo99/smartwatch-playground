@@ -1,45 +1,45 @@
-# Thói quen
+# Habits
 
-Theo dõi thói quen hằng ngày trên Amazfit Bip 6, không cần điện thoại. Bạn chọn tối đa 5 thói quen từ danh sách có sẵn (đồng hồ không gõ chữ được), mỗi ngày chạm một lần để đánh dấu. App có chuỗi ngày, bản đồ nhiệt 5 tuần, nhắc việc chưa xong và mục tiêu đọc sách cả năm.
+Track daily habits on the Amazfit Bip 6, no phone needed. You pick up to 5 habits from a built-in list (the watch cannot type text), and tap once a day to mark each one. The app has streaks, a 5-week heatmap, a reminder for unfinished habits, and a yearly reading goal.
 
-## Danh sách có sẵn
+## Built-in list
 
-- **Có / không**: Tập thể dục, Học tiếng Anh, Thiền, Đi bộ, Không mạng xã hội, Ngủ trước 23h, Dậy sớm, Viết nhật ký, Uống vitamin.
-- **Đếm, có mục tiêu ngày**: Đọc sách (trang, mặc định 20, mỗi chạm +5), Uống nước (cốc, 8, +1), Chống đẩy (cái, 30, +10).
+- **Yes / no**: `Tập thể dục` (Exercise), `Học tiếng Anh` (Study English), `Thiền` (Meditate), `Đi bộ` (Walk), `Không mạng xã hội` (No social media), `Ngủ trước 23h` (Sleep before 11 pm), `Dậy sớm` (Wake up early), `Viết nhật ký` (Journal), `Uống vitamin` (Take vitamins).
+- **Counted, with a daily goal**: `Đọc sách` (Read; pages, default 20, +5 per tap), `Uống nước` (Drink water; cups, 8, +1), `Chống đẩy` (Push-ups; reps, 30, +10).
 
-## Màn hình và cử chỉ
+## Screens and gestures
 
-Vuốt lên/xuống để đổi màn, vuốt phải để quay lại.
+Swipe up/down to change screens, swipe right to go back.
 
-1. **Hôm nay**: mỗi thói quen là một ô. Chạm là xong (chạm lại để bỏ), hoặc cộng thêm một nấc với loại đếm. Ô đã xong chuyển sang nền xanh. Khi chưa đủ 5 thói quen sẽ có ô `Thêm`.
-2. **7 ngày qua**: mỗi thói quen một hàng, mỗi ngày một ô (xanh = xong, xanh tối = làm một phần). Chạm một hàng để xem chi tiết.
-3. **Cài đặt**: Thói quen, Nhắc nhở, Sách năm nay.
+1. **`Hôm nay`** (Today): each habit is a tile. Tap to mark it done (tap again to undo), or add one step for counted habits. Done tiles turn green. While you have fewer than 5 habits there is a `Thêm` (Add) tile.
+2. **`7 ngày qua`** (Last 7 days): one row per habit, one cell per day (green = done, dark green = partly done). Tap a row to see its details.
+3. **`Cài đặt`** (Settings): `Thói quen` (Habits), `Nhắc nhở` (Reminder), `Sách năm nay` (Books this year).
 
-**Chi tiết thói quen** (2 màn):
-- Chuỗi hiện tại, chuỗi dài nhất, bản đồ nhiệt 5 tuần (tuần này ở hàng cuối, ô viền trắng là hôm nay), tỉ lệ tháng này.
-- Ghi lại cho `Hôm nay` hoặc `Hôm qua` (quên đánh dấu vẫn sửa được); với loại đếm thì chỉnh số đã làm và mục tiêu mỗi ngày.
+**Habit details** (2 screens):
+- Current streak, longest streak, 5-week heatmap (this week is the bottom row, the white-outlined cell is today), completion rate this month.
+- Log for `Hôm nay` (Today) or `Hôm qua` (Yesterday), so you can still fix a day you forgot to mark; for counted habits, adjust the amount done and the daily goal.
 
-**Widget** (vuốt từ mặt đồng hồ): các ô của hôm nay, chạm một ô là đánh dấu luôn; chạm chỗ khác để mở app.
+**Widget** (swipe from the watch face): today's tiles; tapping a tile marks it right away; tap anywhere else to open the app.
 
-## Cài đặt
+## Settings
 
-- **Thói quen**: chạm để thêm hoặc bỏ, tối đa 5. Bỏ đi vẫn giữ lịch sử, thêm lại là thấy.
-- **Nhắc nhở**: bật/tắt, giờ và phút (bước 5 phút). Đến giờ, nếu còn thói quen chưa xong thì đồng hồ báo kèm danh sách; xong hết thì im lặng. Vẫn chạy khi app đã đóng. Lần bật đầu tiên đồng hồ hỏi quyền chuông và thông báo; nếu từ chối, nhắc nhở vẫn tắt và bật lại sẽ được hỏi lại. Có nút `Thử thông báo`.
-- **Sách năm nay**: số cuốn đã xong so với mục tiêu năm, trang đã đọc (lấy từ thói quen Đọc sách), trung bình mỗi ngày, số trang cần đọc mỗi ngày để kịp, dự kiến cả năm. Bấm `Xong 1 cuốn` khi đọc xong một cuốn. Vuốt lên để đổi mục tiêu (số cuốn/năm, số trang mỗi cuốn).
+- **`Thói quen`** (Habits): tap to add or remove, up to 5. Removing a habit keeps its history; add it back and it shows up again.
+- **`Nhắc nhở`** (Reminder): on/off, hour and minute (5-minute steps). At that time, if some habits are still unfinished, the watch alerts you with the list; if everything is done, it stays silent. Works even when the app is closed. The first time you turn it on, the watch asks for alarm and notification permission; if you refuse, the reminder stays off and you will be asked again when you turn it back on. There is a `Thử thông báo` (Test notification) button.
+- **`Sách năm nay`** (Books this year): books finished against the yearly goal, pages read (taken from the `Đọc sách` habit), daily average, pages needed per day to stay on track, and the projection for the full year. Tap `Xong 1 cuốn` (Finished 1 book) when you finish a book. Swipe up to change the goal (books per year, pages per book).
 
-## Quy tắc và giới hạn
+## Rules and limits
 
-- Chuỗi tính theo ngày đã xong liên tiếp. Hôm nay chưa xong thì chuỗi chưa mất. Loại đếm xong khi đạt mục tiêu của chính ngày đó; đổi mục tiêu chỉ áp dụng từ hôm nay.
-- Lưu chi tiết 120 ngày. Ngày cũ hơn bị xoá nhưng chuỗi và kỷ lục vẫn được giữ.
-- Chỉ sửa được hôm nay và hôm qua.
-- Nhắc nhở đặt sẵn 14 chuông; mỗi lần báo tự đặt thêm một chuông, mở app thì đặt lại từ đầu. Nếu đồng hồ chỉ nhận ít chuông hơn thì chuỗi ngắn hơn nhưng vẫn tự nối; không đặt được chuông nào thì Cài đặt hiện `lỗi`.
-- Số trang trong năm chỉ tính từ khi bắt đầu dùng app.
+- A streak counts consecutive done days. If today isn't done yet, the streak isn't lost. A counted habit is done when it reaches that day's own goal; changing the goal only applies from today on.
+- Details are kept for 120 days. Older days are deleted, but streaks and records are kept.
+- Only today and yesterday can be edited.
+- The reminder schedules 14 alarms ahead; each alert schedules one more, and opening the app reschedules from scratch. If the watch accepts fewer alarms, the chain is shorter but still extends itself; if no alarm can be set, Settings shows `lỗi` (error).
+- Pages for the year only count from when you started using the app.
 
-## Lệnh
+## Commands
 
 ```sh
 npm test
-npm run preview                                  # quét QR để cài
-node ../design/make-assets.mjs habits            # vẽ lại ảnh (macOS)
-node --no-warnings ../design/mockups.mjs habits <thư mục>   # ảnh mọi màn hình
+npm run preview                                  # scan the QR code to install
+node ../design/make-assets.mjs habits            # redraw images (macOS)
+node --no-warnings ../design/mockups.mjs habits <dir>   # images of every screen
 ```

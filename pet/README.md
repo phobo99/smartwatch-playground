@@ -1,30 +1,30 @@
 # Pet
 
-Bông là một bé mèo-chim tròn sống trong Amazfit Bip 6. Tâm trạng và sức lực của Bông đi theo ngày thật của bạn: số bước so với mục tiêu, giấc ngủ đêm qua, số giờ có đứng dậy, nhịp tim nghỉ, và những lần bạn bấm "Cho ăn" (khi bạn ăn một bữa) hay "Chơi" (khi bạn nghỉ tay một chút). Bông luôn nói lý do ("Hôm nay mới đi 1.200 bước") và chỉ rủ rê nhẹ nhàng, không trách móc.
+Bông is a round little cat-bird living in the Amazfit Bip 6. Bông's mood and energy follow your real day: steps against your goal, last night's sleep, the number of hours you stood up, resting heart rate, and the times you press `Cho ăn` (Feed; when you eat a meal) or `Chơi` (Play; when you take a short break). Bông always says why (`Hôm nay mới đi 1.200 bước`, "Only 1,200 steps so far today") and only nudges gently, never scolds.
 
-Chạy offline, chỉ trên đồng hồ, không cần điện thoại.
+Runs offline, on the watch only, no phone needed.
 
-## Màn hình và thao tác
-Trong app, vuốt lên/xuống (hoặc xoay núm) để đổi màn; vuốt sang phải để thoát.
-1. **Bông**: hình Bông chuyển động, tâm trạng (Vui vẻ, Thong thả, Buồn ngủ, Hơi buồn, Phấn khích, Đang ngủ), một câu lý do, hai nút **Cho ăn** và **Chơi**. Từ 22h đến 6h Bông ngủ, không có nút.
-2. **Hôm nay**: bước chân, giấc ngủ, giờ đứng dậy, số bữa ăn, số lần nghỉ chơi, nhịp tim nghỉ so với mọi khi.
-3. **7 ngày**: mặt Bông và điểm của từng ngày, bước trung bình, giấc ngủ trung bình.
-4. **Lớn lên**: cấp, XP, ba dáng lớn (Bé con cấp 1, Nhóc cấp 3, Lớn rồi cấp 6), số ngày bên nhau.
+## Screens and controls
+In the app, swipe up/down (or turn the crown) to change screens; swipe right to exit.
+1. **`Bông`**: animated Bông, the mood (`Vui vẻ` (Happy), `Thong thả` (Relaxed), `Buồn ngủ` (Sleepy), `Hơi buồn` (A bit sad), `Phấn khích` (Excited), `Đang ngủ` (Asleep)), one line explaining why, and two buttons, **`Cho ăn`** and **`Chơi`**. From 22h to 6h Bông sleeps and there are no buttons.
+2. **`Hôm nay`** (Today): steps, sleep, stand hours, meals, play breaks, resting heart rate compared with usual.
+3. **`7 ngày`** (7 days): Bông's face and the score for each day, average steps, average sleep.
+4. **`Lớn lên`** (Growing up): level, XP, three growth stages (`Bé con` (Baby) level 1, `Nhóc` (Kid) level 3, `Lớn rồi` (Grown up) level 6), days together.
 
-**Widget vuốt ngang**: Bông, tâm trạng và một câu. Chạm vào là mở app.
+**Horizontal swipe widget**: Bông, the mood and one line. Tap to open the app.
 
-## Cách tính
-- XP mỗi ngày (tối đa 110): bước tới mục tiêu 40, ngủ đủ 7 giờ 20, đứng đủ mục tiêu 20, mỗi bữa 5 (tối đa 3), mỗi lần chơi 5 (tối đa 3).
-- Bữa ăn cách nhau ít nhất 90 phút (tối đa 4 bữa/ngày), lần chơi cách nhau 20 phút (tối đa 6) mới được tính.
-- Cấp n bắt đầu từ 50·n·(n−1) XP: 100, 300, 600, 1000...
-- Lưu 60 ngày; XP của ngày cũ hơn vẫn được giữ.
+## How it is calculated
+- Daily XP (max 110): steps reaching the goal 40, 7 hours of sleep 20, meeting the stand goal 20, each meal 5 (max 3), each play 5 (max 3).
+- Meals only count if at least 90 minutes apart (max 4 meals/day), plays if 20 minutes apart (max 6).
+- Level n starts at 50·n·(n−1) XP: 100, 300, 600, 1000...
+- 60 days are stored; XP from older days is still kept.
 
-## Giới hạn
-- Bông chỉ biết số liệu của ngày bạn mở app hoặc nhìn widget; ngày không mở sẽ trống trong biểu đồ.
-- Cần quyền đọc bước, giấc ngủ, đứng dậy, nhịp tim (hỏi lúc cài). Thiếu quyền hoặc thiếu số liệu thì Bông vẫn chạy, ghi "chưa có".
-- Giấc ngủ do đồng hồ cập nhật khoảng 30 phút một lần.
-- Không có thông báo hay chạy nền.
+## Limits
+- Bông only knows the data for days you open the app or look at the widget; days you don't open stay empty in the chart.
+- Needs permission to read steps, sleep, standing, heart rate (asked at install). If permissions or data are missing, Bông still runs and shows `chưa có` (not yet available).
+- Sleep is updated by the watch about every 30 minutes.
+- No notifications and no background running.
 
-## Phát triển
-- `npm test`: kiểm thử logic, trang, widget và bố cục.
-- `node ../design/make-assets.mjs pet` rồi `node --no-warnings ../design/mockups.mjs pet <thư mục>`: vẽ hình Bông (tools/assets.mjs) và ảnh các màn hình.
+## Development
+- `npm test`: tests the logic, pages, widget and layout.
+- `node ../design/make-assets.mjs pet` then `node --no-warnings ../design/mockups.mjs pet <dir>`: draws Bông (tools/assets.mjs) and images of the screens.

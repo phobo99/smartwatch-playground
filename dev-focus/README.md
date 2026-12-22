@@ -1,51 +1,51 @@
 # Dev Focus
 
-Pomodoro cho Amazfit Bip 6: hẹn giờ, nhãn việc, thống kê, báo hết giờ cả khi app đã đóng, bài tập 2 phút mỗi lần nghỉ, nhắc mắt 20-20-20.
+Pomodoro for Amazfit Bip 6: timer, task labels, stats, a time's-up alert even when the app is closed, a 2-minute exercise every break, and a 20-20-20 eye reminder.
 
-## Màn hình và cử chỉ
+## Screens and gestures
 
-Vuốt lên/xuống để đổi màn, vuốt phải để quay lại.
+Swipe up/down to change screens, swipe right to go back.
 
-1. **Hẹn giờ**: vòng tiến độ, pha hiện tại, giờ kết thúc, vị trí trong chu kỳ (ví dụ 2/4), số phiên hôm nay so với mục tiêu.
-   - Đang chạy: `Dừng`, `+5 phút`, `Bỏ qua`. Đang dừng: `Tiếp`, `Huỷ`, `Bỏ qua`.
-   - Bấm `# Code` để đổi nhãn: Code, Review, Họp, Học, Khác.
-   - Trong giờ nghỉ nút này thành bài tập của lần nghỉ đó (ví dụ `Tập cổ`), tập xong thành `Đã tập`.
-2. **Hôm nay**: số phiên, phút tập trung, tiến độ mục tiêu, chia theo nhãn, số bài tập hôm nay và tuần này (từ thứ Hai).
-3. **7 ngày**: biểu đồ (cam = đạt mục tiêu), tổng 30 ngày, chuỗi ngày hiện tại và dài nhất. Bấm một cột để xem chi tiết ngày, rồi `Trước` / `Sau`.
-4. **Cài đặt**.
+1. **Timer**: progress ring, current phase, end time, position in the cycle (for example 2/4), today's sessions against the goal.
+   - Running: `Dừng` (Pause), `+5 phút` (+5 min), `Bỏ qua` (Skip). Paused: `Tiếp` (Resume), `Huỷ` (Cancel), `Bỏ qua`.
+   - Tap `# Code` to change the label: Code, Review, `Họp` (Meeting), `Học` (Study), `Khác` (Other).
+   - During a break this button becomes that break's exercise (for example `Tập cổ`, Neck exercise), and after you finish it becomes `Đã tập` (Done).
+2. **Today**: sessions, focus minutes, goal progress, split by label, exercises today and this week (from Monday).
+3. **7 days**: chart (orange = goal met), 30-day total, current and longest streak. Tap a bar to see that day's details, then `Trước` (Previous) / `Sau` (Next).
+4. **Settings**.
 
-**Bài tập** (mở từ nút trong giờ nghỉ): vòng đếm ngược từng bước 20-40 giây với lời hướng dẫn ngắn, đồng hồ rung nhẹ khi sang bước mới. `Tiếp` sang bước sau, `Bỏ qua` thoát không tính. Đi hết các bước là tính 1 bài (mỗi lần nghỉ tính 1 lần). Màn hình sáng suốt bài tập.
+**Exercise** (opened from the button during a break): a countdown ring for each 20-40 second step with a short instruction, and the watch vibrates lightly on each new step. `Tiếp` goes to the next step, `Bỏ qua` exits without counting. Going through all steps counts as 1 exercise (each break counts once). The screen stays on for the whole exercise.
 
-Có 6 bài, mỗi bài khoảng 2 phút, lần lượt theo vùng: cổ, vai, cổ tay, lưng trên, mắt, đứng và đi lại. Đây là các động tác giãn cơ thông thường, làm nhẹ nhàng, thấy đau thì dừng; không thay lời khuyên của bác sĩ.
+There are 6 exercises, each about 2 minutes, rotating through areas: neck, shoulders, wrists, upper back, eyes, standing and walking. These are ordinary stretches; do them gently and stop if it hurts; they do not replace a doctor's advice.
 
-Widget (vuốt từ mặt đồng hồ): hẹn giờ với đủ nút, số phiên hôm nay, chạm phần trên các nút để mở app. Trong giờ nghỉ widget ghi bài tập, chạm là mở thẳng bài tập.
+Widget (swipe from the watch face): timer with all buttons, today's sessions, tap the area above the buttons to open the app. During a break the widget shows the exercise, and tapping it opens the exercise directly.
 
-## Cài đặt
+## Settings
 
-- **Thời lượng**: 25/5/15, 50/10/20, 90/20/30 (làm / nghỉ / nghỉ dài). Vuốt lên để tự chỉnh từng số và số phiên trước khi nghỉ dài.
-- **Mục tiêu**: 1 đến 20 phiên mỗi ngày.
-- **Tự chạy**: tự bắt đầu nghỉ (mặc định bật), tự làm tiếp (mặc định tắt).
-- **Rung**: 6 kiểu, có nút thử.
-- **Bài tập**: bật/tắt (mặc định bật) và chọn vùng, ít nhất 1 vùng. Thông báo hết giờ làm ghi luôn bài tập sắp tới.
-- **20-20-20**: mặc định tắt. Bật thì trong lúc đang làm việc, cứ 20 phút làm việc (không tính lúc dừng) có thông báo rung nhẹ "Nhìn xa 6 m trong 20 giây", cả khi app đóng. Không nhắc trong phút cuối của phiên vì đã có thông báo hết giờ. Có nút thử.
+- **Duration**: 25/5/15, 50/10/20, 90/20/30 (work / break / long break). Swipe up to set each number yourself, plus the number of sessions before a long break.
+- **Goal**: 1 to 20 sessions per day.
+- **Auto-run**: auto-start breaks (on by default), auto-continue work (off by default).
+- **Vibration**: 6 patterns, with a test button.
+- **Exercise**: on/off (on by default) and choice of areas, at least 1 area. The end-of-work notification also names the upcoming exercise.
+- **20-20-20**: off by default. When on, while you are working, every 20 minutes of work (not counting paused time) you get a light vibrating notification `Nhìn xa 6 m trong 20 giây` (Look 6 m away for 20 seconds), even when the app is closed. It does not remind in the last minute of a session because the time's-up notification is already coming. Has a test button.
 
-Đổi thời lượng không ảnh hưởng pha đang chạy, chỉ áp dụng từ pha sau.
+Changing the duration does not affect the phase in progress; it only applies from the next phase.
 
-## Quy tắc
+## Rules
 
-- Phiên tính cho ngày nó kết thúc. Phiên bị bỏ qua hoặc huỷ không tính. `+5 phút` được cộng vào phút tập trung.
-- Chuỗi ngày: ngày có ít nhất 1 phiên. Hôm nay chưa có phiên thì chuỗi chưa mất.
-- Lưu chi tiết 60 ngày.
-- Khi app đóng, chuỗi tự chạy đặt sẵn tối đa **12 chuông** (12 pha, khoảng 6 giờ với 50/10) rồi dừng chờ bạn. Mở app, mở widget hoặc bấm nút hẹn giờ là tính lại từ đầu.
-- Nhắc 20-20-20 chỉ dùng thêm đúng 1 chuông: mỗi lần nhắc tự đặt lần sau. Nếu đồng hồ hết chỗ, chuỗi tự chạy bớt 1 pha cuối để nhường chỗ; chuông hết giờ luôn được ưu tiên.
-- Lịch sử bài tập lưu 14 ngày.
-- Dữ liệu của bản 1, 2 và 3.0 được giữ; các phiên cũ mang nhãn Khác. Lần nghỉ đang chạy từ bản 3.0 không có bài tập.
+- A session counts for the day it ends. Skipped or cancelled sessions do not count. `+5 phút` is added to focus minutes.
+- Streak: days with at least 1 session. If today has no session yet, the streak is not lost yet.
+- Details are kept for 60 days.
+- When the app is closed, the auto-run chain schedules up to **12 alarms** (12 phases, about 6 hours with 50/10) and then stops and waits for you. Opening the app, opening the widget or tapping a timer button recalculates from the start.
+- The 20-20-20 reminder uses exactly 1 extra alarm: each reminder schedules the next one. If the watch runs out of slots, the auto-run chain drops its last phase to make room; time's-up alarms always take priority.
+- Exercise history is kept for 14 days.
+- Data from versions 1, 2 and 3.0 is kept; old sessions get the `Khác` label. A break running from version 3.0 has no exercise.
 
-## Lệnh
+## Commands
 
 ```sh
 npm test
-npm run preview                    # quét QR để cài
-npm run assets                     # vẽ lại ảnh (macOS)
-node ../design/mockups.mjs dev-focus <dir>   # thêm contact-sheet.png của mọi màn hình
+npm run preview                    # scan the QR code to install
+npm run assets                     # redraw images (macOS)
+node ../design/mockups.mjs dev-focus <dir>   # add contact-sheet.png of every screen
 ```

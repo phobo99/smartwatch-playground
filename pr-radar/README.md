@@ -1,71 +1,71 @@
 # PR Radar (Amazfit Bip 6)
 
-Xem PR đang chờ bạn review, PR của bạn, và PR người khác hoặc bot (ví dụ dependabot) mở ở repo của bạn.
-Đồng hồ hỏi app Zepp trên điện thoại, điện thoại gọi GitHub qua HTTPS. App không chạy nền.
+See the PRs waiting for your review, your own PRs, and PRs opened by other people or bots (for example dependabot) in your repos.
+The watch asks the Zepp app on the phone, and the phone calls GitHub over HTTPS. The app does not run in the background.
 
-## Màn hình và thao tác
+## Screens and controls
 
-Vuốt **lên / xuống** để đổi màn hình. Vuốt sang phải là quay lại (của hệ thống).
+Swipe **up / down** to change screens. Swipe right to go back (system gesture).
 
-| Màn hình | Nội dung | Bấm |
+| Screen | Content | Tap |
 |---|---|---|
-| Tổng quan | Số PR, biểu đồ CI, PR chờ lâu nhất, giờ cập nhật | Số: mở danh sách. PR: mở chi tiết |
-| Chờ bạn review / PR của tôi / PR khác ở repo tôi | 3 PR đầu | PR: chi tiết. "xem chi tiết": cả danh sách |
-| Kết nối | Lỗi, tài khoản, thời gian phản hồi, số lượt GitHub còn lại | "làm mới", "cài đặt" |
+| Overview | PR counts, CI chart, longest-waiting PR, last update time | A count: open the list. A PR: open its detail |
+| `Chờ bạn review` (Waiting for your review) / `PR của tôi` (My PRs) / `PR khác ở repo tôi` (Other PRs in my repos) | First 3 PRs | A PR: detail. `xem chi tiết` (see details): the full list |
+| `Kết nối` (Connection) | Errors, account, response time, remaining GitHub requests | `làm mới` (refresh), `cài đặt` (settings) |
 
-- **Chi tiết PR**: tác giả, thời gian, nháp, review, CI, xung đột, dòng code, số file, bình luận, nhãn, nhánh,
-  và mã QR để mở PR trên điện thoại. Số liệu được lưu lại, có ghi đã cũ bao lâu. Tự hỏi lại sau 5 phút.
-- **Màn hình vuốt (widget)**: số PR, CI lỗi, PR chờ lâu nhất, giờ cập nhật. Chỉ hiện dữ liệu app đã lưu.
+- **PR detail**: author, times, draft, reviews, CI, conflicts, lines of code, file count, comments, labels, branches,
+  and a QR code to open the PR on the phone. Data is cached, with a note of how old it is. It asks again after 5 minutes.
+- **Swipe screen (widget)**: PR counts, failing CI, longest-waiting PR, last update time. It only shows data the app has saved.
 
-## Cài đặt trên đồng hồ
+## Settings on the watch
 
-| Mục | Mặc định |
+| Item | Default |
 |---|---|
-| Sắp xếp: mới cập nhật, cũ nhất, mới nhất | mới cập nhật |
-| Tô vàng PR không ai sửa từ 3, 7, 14 hoặc 30 ngày | 7 ngày |
-| Danh sách nào được hiện (ít nhất một) | cả ba |
-| Ẩn PR nháp | tắt |
-| Rung khi lần làm mới thấy yêu cầu review mới, hoặc CI chuyển sang lỗi | bật |
-| Tự làm mới mỗi phút (giữ màn hình sáng, tốn pin) | tắt |
+| Sort: `mới cập nhật` (recently updated), `cũ nhất` (oldest), `mới nhất` (newest) | `mới cập nhật` |
+| Highlight in yellow PRs nobody has updated for 3, 7, 14 or 30 days | 7 days |
+| Which lists are shown (at least one) | all three |
+| Hide draft PRs | off |
+| Vibrate when a refresh finds a new review request, or CI turns to failing | on |
+| Auto-refresh every minute (keeps the screen on, uses battery) | off |
 
-Lần tải đầu tiên khi mở app không rung.
+The first load when the app opens does not vibrate.
 
-## Cài đặt app
+## Installing the app
 
 ```
 npm install
 npm test
 zeus build
-zeus preview   # quét QR bằng app Zepp
+zeus preview   # scan the QR code with the Zepp app
 ```
 
-## Tạo token GitHub
+## Creating a GitHub token
 
-1. Repo công ty: hỏi quy định của công ty trước. Tổ chức có thể chặn hoặc phải duyệt token.
-2. Mở GitHub > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token.
-3. Expiration: chọn ngắn, ví dụ 30 ngày.
-4. Resource owner: chọn tài khoản chứa repo. Một token chỉ đọc được repo riêng tư của **một** owner.
-5. Repository access: chỉ chọn các repo cần xem.
-6. Repository permissions, chỉ đặt **Read-only**:
+1. Company repos: check your company's policy first. The organization may block tokens or require approval.
+2. Open GitHub > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token.
+3. Expiration: pick something short, for example 30 days.
+4. Resource owner: pick the account that holds the repos. One token can only read the private repos of **one** owner.
+5. Repository access: select only the repos you need to see.
+6. Repository permissions, set only **Read-only**:
    - Pull requests
-   - Commit statuses (để xem trạng thái CI)
-   - Metadata (GitHub tự thêm)
-7. Mở app Zepp > PR Radar > cài đặt, dán token. Xóa token khỏi clipboard sau khi dán.
-8. Nếu muốn, điền bộ lọc: `my-org, someone/repo` (tối đa 6 mục).
+   - Commit statuses (to see CI status)
+   - Metadata (GitHub adds this automatically)
+7. Open the Zepp app > PR Radar > settings, and paste the token. Clear the token from the clipboard after pasting.
+8. Optionally, fill in a filter: `my-org, someone/repo` (up to 6 entries).
 
-Không tính năng nào cần thêm quyền. Nếu GitHub từ chối một mục, mục đó hiện "không có quyền" hoặc "CI ?",
-phần còn lại vẫn chạy. App không xem được tên từng check, vì token fine-grained không đọc được Checks API.
+No feature needs extra permissions. If GitHub refuses an item, that item shows `không có quyền` (no permission) or `CI ?`,
+and the rest keeps working. The app cannot see the names of individual checks, because fine-grained tokens cannot read the Checks API.
 
-## An toàn
+## Security
 
-- Token nằm trong `settingsStorage` trên điện thoại. Tài liệu Zepp **không nói** nơi này có mã hóa hay không,
-  nên hãy dùng token chỉ đọc, ít repo và hạn ngắn.
-- Token chỉ gửi tới `api.github.com`. App không ghi log token, không hiện lại token và không gửi token sang đồng hồ.
-- Đồng hồ lưu tên tài khoản, danh sách PR gần nhất và chi tiết của 20 PR đã mở.
-- Mất điện thoại hoặc nghi lộ token: thu hồi token trên GitHub ngay.
+- The token lives in `settingsStorage` on the phone. The Zepp docs **do not say** whether this storage is encrypted,
+  so use a read-only token with few repos and a short expiry.
+- The token is only sent to `api.github.com`. The app does not log the token, does not show it again, and does not send it to the watch.
+- The watch stores the account name, the latest PR lists, and the details of 20 opened PRs.
+- If you lose your phone or suspect the token has leaked: revoke the token on GitHub immediately.
 
-## Giới hạn
+## Limits
 
-- Mỗi danh sách tải tối đa 15 PR. Số đếm là tổng số thật; biểu đồ CI chỉ tính PR đã tải.
-- "Chờ lâu nhất" tính từ ngày mở PR, không phải ngày bạn được yêu cầu review.
-- Danh sách review gồm cả yêu cầu gửi cho team của bạn. PR ở repo mà token không đọc được sẽ không hiện.
+- Each list loads at most 15 PRs. The counts are the real totals; the CI chart only counts the loaded PRs.
+- "Longest waiting" is measured from the day the PR was opened, not the day you were asked to review.
+- The review list includes requests sent to your teams. PRs in repos the token cannot read are not shown.

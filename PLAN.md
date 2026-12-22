@@ -1,73 +1,73 @@
-# Plan: các app còn lại cho Amazfit Bip 6
+# Plan: the remaining apps for the Amazfit Bip 6
 
-**Trạng thái 22/12/2026:** dev-focus và lunar-calendar lên 3.1.0, claude-monitor 3.0.3 (mã mới 27112), pr-radar giữ 3.0.0, terminal-face 2.0.0. Thêm 8 thư mục mới: water (27105), habits (27106), money (27107), fun (27113), vocab (27114), pet (27110), mac-link (27111, kèm server trên Mac), aurora-face (26616, mặt đồng hồ). Tất cả đã qua test và biên dịch, chưa thử trên đồng hồ. Cách dùng nằm trong README của từng thư mục. Phần dưới là plan ban đầu.
+**Status 22/12/2026:** dev-focus and lunar-calendar are at 3.1.0, claude-monitor 3.0.3 (new id 27112), pr-radar stays at 3.0.0, terminal-face 2.0.0. Added 8 new folders: water (27105), habits (27106), money (27107), fun (27113), vocab (27114), pet (27110), mac-link (27111, with a server on the Mac), aurora-face (26616, watch face). All have passed tests and compiled, not yet tried on the watch. Usage is in each folder's README. Below is the original plan.
 
-## Thứ tự
+## Order
 
-| Bước | Việc | Phụ thuộc | Chạy song song? |
+| Step | Task | Depends on | Run in parallel? |
 |---|---|---|---|
-| 0 | Cài `terminal-face` lên đồng hồ thật | Bạn đăng nhập Zepp, quét QR | Không. Phải qua bước này trước |
-| 1 | A: Dev Focus, B: Lịch âm | Bước 0 | Có, 2 subagent |
-| 2 | C: Thử mạng (spike) | Bước 0 | Có, cùng lúc với bước 1 |
-| 3 | D: PR Radar, E: Claude Code Monitor | C đạt | Có, 2 subagent |
-| 4 | Review chéo, bạn thử trên đồng hồ | Từng app | Theo từng app |
+| 0 | Install `terminal-face` on the real watch | You sign in to Zepp, scan the QR code | No. This step must pass first |
+| 1 | A: Dev Focus, B: Lunar calendar | Step 0 | Yes, 2 subagents |
+| 2 | C: Network test (spike) | Step 0 | Yes, at the same time as step 1 |
+| 3 | D: PR Radar, E: Claude Code Monitor | C passes | Yes, 2 subagents |
+| 4 | Cross-review, you try it on the watch | Each app | Per app |
 
-Bước 0 chặn mọi thứ: nếu cài qua QR không chạy thì cả 4 app đều không cài được.
+Step 0 blocks everything: if installing via QR doesn't work, none of the 4 apps can be installed.
 
-## Quy ước chung (đưa vào mọi brief)
+## Shared conventions (put into every brief)
 
-- Đọc `terminal-face/` trước: dùng lại `app.json` (target Bip 6), `utils/lunar.js`, bảng màu và font.
-- Mỗi subagent chỉ sửa thư mục của mình. Không commit, không thêm dependency khi chưa hỏi.
-- Bip 6: 390x450, bo góc 86, 2 nút, API_LEVEL 4.2, deviceSource 9765120 / 9765121 / 10158337.
-- `appType: "app"`, mỗi app một `appId` riêng.
-- Logic tách khỏi UI và có `node --test`. Xong khi test pass, `zeus build` pass, có ảnh mô phỏng.
-- Subagent không tự đăng nhập, không quét QR. Phần thử trên máy thật do bạn làm.
+- Read `terminal-face/` first: reuse `app.json` (Bip 6 target), `utils/lunar.js`, the color palette and fonts.
+- Each subagent only edits its own folder. No commits, no new dependencies without asking.
+- Bip 6: 390x450, corner radius 86, 2 buttons, API_LEVEL 4.2, deviceSource 9765120 / 9765121 / 10158337.
+- `appType: "app"`, each app has its own `appId`.
+- Logic is separated from UI and has `node --test`. Done when tests pass, `zeus build` passes, and there are mockup images.
+- Subagents do not sign in on their own and do not scan QR codes. Testing on the real device is done by you.
 
-## A. Dev Focus (`dev-focus/`) - dễ
+## A. Dev Focus (`dev-focus/`) - easy
 
-- Pomodoro 50/10: bắt đầu, tạm dừng, bỏ qua; đếm số phiên trong ngày; nhắc đứng dậy.
-- Hết giờ phải báo cả khi app đã đóng: `@zos/alarm` đánh thức App Service, App Service gọi `@zos/notification`.
-  Không dùng `setTimeout` (App Service không hỗ trợ). App Service chạy một lần bị giới hạn 600 ms.
-- Permission: `device:os.alarm`, `device:os.notification`.
-- Lưu mốc kết thúc (timestamp), không lưu số giây còn lại, để mở lại app vẫn đúng.
-- Test: chuyển trạng thái, qua nửa đêm, mở lại app sau khi hết giờ.
+- Pomodoro 50/10: start, pause, skip; count sessions per day; stand-up reminder.
+- When time is up it must alert even when the app is closed: `@zos/alarm` wakes the App Service, and the App Service calls `@zos/notification`.
+  Do not use `setTimeout` (App Service doesn't support it). A single App Service run is limited to 600 ms.
+- Permissions: `device:os.alarm`, `device:os.notification`.
+- Store the end time (timestamp), not the remaining seconds, so it is still correct when the app is reopened.
+- Tests: state transitions, crossing midnight, reopening the app after time is up.
 
-## B. Lịch âm (`lunar-calendar/`) - dễ
+## B. Lunar calendar (`lunar-calendar/`) - easy
 
-- Ngày âm hôm nay, lịch tháng, đếm ngược tới rằm, mùng một, Tết. Thêm SecondaryWidget.
-- Copy `terminal-face/utils/lunar.js` (đã test). Không dùng lunar API của Zepp vì chỉ chạy khi máy để tiếng Trung.
-- Test: Tết 2027 = 6/2/2027, Tết 2030 = 2/2/2030, tháng nhuận 6/2025.
+- Today's lunar date (âm lịch), month calendar, countdown to rằm (full-moon day, the 15th of the lunar month), mùng một (the 1st of the lunar month), Tết (Lunar New Year). Add a SecondaryWidget.
+- Copy `terminal-face/utils/lunar.js` (already tested). Don't use Zepp's lunar API because it only works when the device is set to Chinese.
+- Tests: Tết 2027 = 6/2/2027, Tết 2030 = 2/2/2030, leap month 6/2025.
 
-## C. Thử mạng (`net-probe/`) - làm trước D và E
+## C. Network test (`net-probe/`) - do before D and E
 
-App nhỏ: đồng hồ -> Side Service (trên điện thoại) -> `fetch`. Tài liệu Zepp không trả lời các câu này nên phải đo:
+Small app: watch -> Side Service (on the phone) -> `fetch`. The Zepp docs don't answer these questions, so they have to be measured:
 
-1. `fetch` tới `http://` trong mạng LAN có được không, hay chỉ `https://`?
-2. App Zepp ở nền thì Side Service còn trả lời không?
-3. Một vòng mất bao lâu?
+1. Does `fetch` to `http://` on the LAN work, or only `https://`?
+2. When the Zepp app is in the background, does the Side Service still respond?
+3. How long does one round trip take?
 
-Kết quả ghi vào `net-probe/RESULT.md`. Nếu (1) không được: E cần HTTPS (ví dụ Tailscale). Nếu (2) không được: chỉ cập nhật khi mở app.
+Write the results to `net-probe/RESULT.md`. If (1) fails: E needs HTTPS (for example Tailscale). If (2) fails: only update when the app is open.
 
-## D. PR Radar (`pr-radar/`) - vừa
+## D. PR Radar (`pr-radar/`) - medium
 
-- Side Service gọi GitHub API: PR chờ review, trạng thái CI của PR của bạn. Đồng hồ hiện danh sách và số đếm.
-- Token fine-grained, chỉ đọc, chỉ những repo cần. Bạn tự nhập trong trang Settings của app; subagent không được đọc hay ghi token.
-- Tài liệu không nói `settingsStorage` có mã hóa không, nên đặt hạn token ngắn.
-- Test với JSON giả: danh sách rỗng, token hết hạn, bị rate limit, mất mạng.
+- The Side Service calls the GitHub API: PRs waiting for review, CI status of your PRs. The watch shows the list and counts.
+- Fine-grained token, read-only, only the repos needed. You enter it yourself in the app's Settings page; subagents must not read or write the token.
+- The docs don't say whether `settingsStorage` is encrypted, so set a short token expiry.
+- Test with fake JSON: empty list, expired token, rate limited, no network.
 
-## E. Claude Code Monitor (`claude-monitor/`) - khó
+## E. Claude Code Monitor (`claude-monitor/`) - hard
 
-- Mac: hook của Claude Code ghi trạng thái phiên (đang chạy / xong / chờ trả lời) vào server Node nhỏ, có token.
-- Đồng hồ: danh sách phiên; rung khi có phiên chờ trả lời, nếu C cho thấy chạy nền được.
-- Chỉ gửi tên project và trạng thái. Không gửi prompt, code hay đường dẫn file.
-- Không mở server ra internet công khai. Sửa `~/.claude/settings.json` phải hỏi trước.
-- Tra tài liệu hook hiện hành trước khi viết.
+- Mac: a Claude Code hook writes session status (running / done / waiting for reply) to a small Node server, with a token.
+- Watch: list of sessions; vibrates when a session is waiting for a reply, if C shows that background running works.
+- Only send the project name and status. Do not send prompts, code or file paths.
+- Do not expose the server to the public internet. Editing `~/.claude/settings.json` requires asking first.
+- Look up the current hook docs before writing.
 
-## Bạn cần quyết
+## You need to decide
 
-- D: repo công ty có cho dùng token cá nhân kiểu này không?
-- E: Mac và điện thoại có dùng chung WiFi không, và có chấp nhận cài Tailscale nếu cần không?
+- D: does the company allow personal tokens like this for its repos?
+- E: are the Mac and the phone on the same WiFi, and are you OK with installing Tailscale if needed?
 
-## Câu lệnh để bắt đầu (sau khi bước 0 chạy được)
+## Prompt to get started (once step 0 works)
 
-> Đọc PLAN.md. Chạy 3 subagent song song cho A, B, C theo đúng quy ước chung. Khi xong, tự kiểm tra test và build của từng cái rồi báo lại.
+> Read PLAN.md. Run 3 subagents in parallel for A, B, C, following the shared conventions exactly. When done, check the tests and build of each one yourself and report back.

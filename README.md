@@ -21,7 +21,7 @@ releases, and it is not affiliated with Zepp Health, Amazfit or Anthropic.
 | `mac-link` | Job-done alerts, meetings and a few Mac controls (with a Mac server) |
 | `design` | Shared look: theme, icons, asset and mockup scripts |
 
-Each folder has its own README (in Vietnamese) with setup steps. Build and
+Each folder has its own README with setup steps. Build and
 install with the Zeus CLI: `cd <folder> && zeus preview`.
 
 ## Screens

@@ -1,45 +1,45 @@
-# Từ vựng
+# Vocabulary
 
-Học từ tiếng Anh theo kiểu lặp lại ngắt quãng (hộp Leitner) trên Amazfit Bip 6. Chạy offline, chỉ trên đồng hồ.
+Learn English words with spaced repetition (Leitner boxes) on the Amazfit Bip 6. Runs offline, on the watch only.
 
-328 thẻ tự viết, chia 4 bộ: **Công việc IT**, **Họp & email**, **Giao tiếp hằng ngày**, **Phrasal verbs** (mỗi bộ 82 thẻ).
-Mỗi thẻ có từ, loại từ, gợi ý cách đọc (chữ in hoa là âm nhấn, chỉ có ở từ dễ đọc sai), nghĩa tiếng Việt, một câu ví dụ.
+328 hand-written cards, split into 4 decks: **`Công việc IT`** (IT work), **`Họp & email`** (Meetings & email), **`Giao tiếp hằng ngày`** (Everyday conversation), **`Phrasal verbs`** (82 cards per deck).
+Each card has the word, its part of speech, a pronunciation hint (capital letters mark the stressed sound; only on words that are easy to mispronounce), the Vietnamese meaning, and one example sentence.
 
-## Màn hình và cử chỉ
+## Screens and gestures
 
-Vuốt lên/xuống để đổi màn, vuốt phải để quay lại.
+Swipe up/down to change screens, swipe right to go back.
 
-1. **Học**: mặt trước là từ. Chạm thẻ hoặc `Xem nghĩa` để lật, rồi chọn `Chưa nhớ` hoặc `Nhớ · N ngày` (N là số ngày tới lần ôn sau).
-   Ôn thẻ đến hạn trước, rồi tới thẻ mới. Học hết phần hôm nay thì hiện `Ôn thêm`: thẻ đã học lâu nhất chưa gặp lại.
-2. **Thống kê**: đã học, thuộc (hộp 4 trở lên, tức đúng liền 4 lần), chuỗi ngày, lượt hôm nay và số thẻ còn lại, tỉ lệ đúng 7 ngày, biểu đồ 7 ngày (đỏ là phần trả lời sai).
-3. **Bộ từ**: chạm một dòng để bật/tắt bộ đó.
-4. **Cài đặt**: số thẻ mới mỗi ngày, mở trang nhắc hằng ngày.
+1. **`Học`** (Study): the front shows the word. Tap the card or `Xem nghĩa` (Show meaning) to flip it, then choose `Chưa nhớ` (Not yet) or `Nhớ · N ngày` (Got it · N days; N is the number of days until the next review).
+   Due cards are reviewed first, then new cards. Once today's portion is done, `Ôn thêm` (Extra review) appears: the cards studied longest ago that you haven't seen again.
+2. **`Thống kê`** (Stats): studied, learned (box 4 or higher, i.e. right 4 times in a row), streak, today's answers and remaining cards, 7-day accuracy, 7-day chart (red is the wrong answers).
+3. **`Bộ từ`** (Decks): tap a row to turn that deck on/off.
+4. **`Cài đặt`** (Settings): new cards per day, and opens the daily reminder page.
 
-Widget (vuốt từ mặt đồng hồ): "Từ của lúc này", tức thẻ kế tiếp trong hàng chờ. `Xem nghĩa`, `Nhớ`, `Chưa nhớ` chấm ngay trên widget; chạm chỗ khác để mở app.
+Widget (swipe from the watch face): `Từ của lúc này` (Word of the moment), i.e. the next card in the queue. `Xem nghĩa`, `Nhớ`, `Chưa nhớ` are graded right on the widget; tap anywhere else to open the app.
 
-## Cài đặt
+## Settings
 
-- **Thẻ mới mỗi ngày**: 0 (chỉ ôn) đến 30, bước 5, mặc định 10.
-- **Nhắc hằng ngày**: bật/tắt, giờ, phút (bước 15). Lần đầu bật sẽ hỏi quyền chuông và thông báo; từ chối thì app ghi "chưa có quyền", tắt rồi bật lại để hỏi lại. Đến giờ, đồng hồ báo số thẻ cần ôn và số thẻ mới, kể cả khi app đóng; hôm đó đã học xong thì không báo.
+- **New cards per day**: 0 (review only) to 30, in steps of 5, default 10.
+- **Daily reminder**: on/off, hour, minute (15-minute steps). The first time you turn it on, it asks for alarm and notification permission; if you refuse, the app shows `chưa có quyền` (no permission yet); turn it off and on again to be asked again. At that time, the watch alerts you with the number of cards to review and new cards, even when the app is closed; if you have already finished studying that day, there is no alert.
 
-## Quy tắc
+## Rules
 
-- Nhớ: thẻ lên một hộp, ôn lại sau 1, 3, 7, 14, 30, 60 ngày. Chưa nhớ: về hộp 0, học lại ngay hôm nay (chen sau một thẻ khác).
-- Ôn thêm: Nhớ không đổi lịch; Chưa nhớ đưa thẻ về hàng ôn hôm nay.
-- Tắt một bộ thì thẻ của bộ đó tạm dừng, tiến độ vẫn giữ.
-- Chuỗi ngày: ngày có ít nhất một lượt trả lời. Hôm nay chưa học thì chuỗi chưa mất. Lưu chi tiết 30 ngày.
-- Thẻ mới lấy lần lượt từ từng bộ đang bật.
+- Got it: the card moves up one box and is reviewed again after 1, 3, 7, 14, 30, 60 days. Not yet: back to box 0, studied again today (slotted in after another card).
+- Extra review: Got it doesn't change the schedule; Not yet moves the card into today's review queue.
+- Turning a deck off pauses its cards; progress is kept.
+- Streak: a day with at least one answer. If you haven't studied today yet, the streak isn't lost. Details are kept for 30 days.
+- New cards are taken in turn from each enabled deck.
 
-## Dữ liệu và dung lượng
+## Data and size
 
-- Thẻ nằm trong `assets/.../decks/<bộ>.txt` (tổng 24 KB), chỉ đọc file của bộ có thẻ đang hiện, không nằm trong code.
-  Mã của trang chính khoảng 25 KB, widget 18 KB, service 8 KB; cả gói cài khoảng 237 KB (nén), phần lớn là font và ảnh nút.
-- Tiến độ lưu trong `state.v1` (vài KB). Thêm thẻ: chỉ thêm dòng vào cuối file và sửa `count` trong `utils/decks.js` (test sẽ kiểm tra).
+- Cards live in `assets/.../decks/<deck>.txt` (24 KB total); only the file for the deck of the card currently shown is read, and cards are not in the code.
+  The main page code is about 25 KB, the widget 18 KB, the service 8 KB; the whole install package is about 237 KB (compressed), mostly fonts and button images.
+- Progress is stored in `state.v1` (a few KB). To add cards: only append lines at the end of the file and update `count` in `utils/decks.js` (the tests check this).
 
-## Lệnh
+## Commands
 
 ```sh
 npm test
-node ../design/make-assets.mjs vocab                  # vẽ lại ảnh (macOS)
-node --no-warnings ../design/mockups.mjs vocab <dir>  # preview widget và ảnh mọi màn hình
+node ../design/make-assets.mjs vocab                  # redraw images (macOS)
+node --no-warnings ../design/mockups.mjs vocab <dir>  # widget preview and images of every screen
 ```

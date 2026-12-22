@@ -1,35 +1,35 @@
-# Vui
+# Fun
 
-App nhỏ cho Amazfit Bip 6 (appId 27113): đếm ngược, chọn ngẫu nhiên, đố vui mỗi ngày. Chạy hoàn toàn trên đồng hồ, không cần điện thoại hay mạng.
+A small app for the Amazfit Bip 6 (appId 27113): countdowns, random picks, and a daily quiz. Runs entirely on the watch, no phone or network needed.
 
-## Màn hình
+## Screens
 
-Mở app là menu 4 ô. Vuốt phải để quay lại.
+Opening the app shows a 4-tile menu. Swipe right to go back.
 
-- **Đếm ngược**: tối đa 8 mục, gần nhất ở trên, mục đã qua ở cuối.
-  - Có sẵn Tết (tính theo âm lịch Việt Nam, kèm tên năm như "Tết Đinh Mùi"), Giáng sinh, Năm mới. Xoá được, thêm lại được.
-  - Thêm ngày riêng: chọn tên (Chuyến đi, Sinh nhật, Kỷ niệm, Ra mắt sản phẩm, Thi, Nghỉ phép, Phỏng vấn, Đám cưới), chỉnh ngày/tháng/năm bằng nút - +, bật/tắt "Hằng năm" (Sinh nhật, Kỷ niệm, Đám cưới mặc định bật).
-  - Chạm một dòng để xem chi tiết: số ngày và giờ:phút:giây chạy từng giây. Xoá phải chạm 2 lần.
-- **Ăn gì?**: chọn món trưa từ 16 món Việt, không ra trùng món vừa chọn. "Danh sách" để bật/tắt từng món (luôn giữ ít nhất 1 món).
-- **Ngẫu nhiên**: 4 màn, vuốt lên/xuống để đổi:
-  Ai trả tiền? (2-8 người, đánh số), Tung đồng xu (đếm ngửa/sấp trong lần mở), Xúc xắc (1-3 viên, có tổng), Số ngẫu nhiên (từ 0 đến 9999).
-- **Đố vui**: mỗi ngày một câu trắc nghiệm (lập trình, lịch sử, địa lý Việt Nam, tiếng Anh), 75 câu, không lặp lại cho đến khi hết bộ. Chỉ trả lời được 1 lần mỗi ngày. Đúng liên tiếp các ngày thì tăng chuỗi; sai hoặc bỏ một ngày thì chuỗi về 0.
-- **Widget vuốt** (thêm trong danh sách widget của đồng hồ): mục đếm ngược gần nhất và trạng thái câu đố hôm nay. Chạm là mở app.
+- **`Đếm ngược`** (Countdown): up to 8 entries, nearest at the top, past entries at the bottom.
+  - Built in: Tết (Lunar New Year, computed from the Vietnamese lunar calendar, with the year name such as `Tết Đinh Mùi`), `Giáng sinh` (Christmas), `Năm mới` (New Year). They can be deleted and added back.
+  - Add your own date: pick a name (`Chuyến đi` (Trip), `Sinh nhật` (Birthday), `Kỷ niệm` (Anniversary), `Ra mắt sản phẩm` (Product launch), `Thi` (Exam), `Nghỉ phép` (Vacation), `Phỏng vấn` (Interview), `Đám cưới` (Wedding)), set day/month/year with the - + buttons, and turn `Hằng năm` (Yearly) on/off (on by default for `Sinh nhật`, `Kỷ niệm`, `Đám cưới`).
+  - Tap a row to see details: days and hours:minutes:seconds ticking every second. Deleting takes 2 taps.
+- **`Ăn gì?`** (What to eat?): picks a lunch dish from 16 Vietnamese dishes, never repeating the one just picked. `Danh sách` (List) turns each dish on/off (at least 1 dish is always kept).
+- **`Ngẫu nhiên`** (Random): 4 screens, swipe up/down to switch:
+  `Ai trả tiền?` (Who pays?; 2-8 people, numbered), `Tung đồng xu` (Coin flip; counts heads/tails for the current session), `Xúc xắc` (Dice; 1-3 dice, with total), `Số ngẫu nhiên` (Random number; from 0 to 9999).
+- **`Đố vui`** (Quiz): one multiple-choice question a day (programming, history, Vietnamese geography, English), 75 questions, no repeats until the whole set is used. You can only answer once per day. Answering correctly on consecutive days grows the streak; a wrong answer or a skipped day resets it to 0.
+- **Swipe widget** (add it from the watch's widget list): the nearest countdown entry and the status of today's quiz. Tap to open the app.
 
-Kết quả chọn ngẫu nhiên có hiệu ứng đổi chữ ngắn rồi rung. Ở màn Ăn gì? và Ngẫu nhiên có thể **lắc tay** thay cho bấm nút (dòng "lắc tay" chỉ hiện khi đồng hồ có cảm biến gia tốc).
+Random results show a short text-shuffling effect, then vibrate. On the `Ăn gì?` and `Ngẫu nhiên` screens you can **shake your wrist** instead of pressing the button (the `lắc tay` (shake) line only appears when the watch has an accelerometer).
 
-## Giới hạn
+## Limits
 
-- Không có thông báo nhắc khi tới ngày; chỉ xem trong app hoặc widget.
-- Độ nhạy khi lắc được chỉnh bằng phỏng đoán (hai cú lắc mạnh trong 0,7 giây), cần thử trên đồng hồ thật.
-- Dữ liệu lưu trong đồng hồ (khoá `fun.v1`); gỡ app là mất.
+- There is no notification when a date arrives; you can only see it in the app or the widget.
+- Shake sensitivity is tuned by guesswork (two strong shakes within 0.7 seconds) and needs testing on a real watch.
+- Data is stored on the watch (key `fun.v1`); uninstalling the app loses it.
 
-## Phát triển
+## Development
 
 ```
-npm test                                         # logic, các trang, bố cục
-node ../design/make-assets.mjs fun               # ảnh
-node --no-warnings ../design/mockups.mjs fun <thư mục>   # preview widget và ảnh mọi màn hình
+npm test                                         # logic, pages, layout
+node ../design/make-assets.mjs fun               # images
+node --no-warnings ../design/mockups.mjs fun <dir>   # widget preview and images of every screen
 ```
 
-Câu hỏi nằm trong `utils/questions.js`: chỉ thêm vào cuối, không đổi thứ tự (vị trí là id đã lưu).
+Questions live in `utils/questions.js`: only append to the end, never reorder (the position is the stored id).

@@ -1,71 +1,71 @@
 # Claude Monitor
 
-App cho Amazfit Bip 6: xem usage của Claude (5 giờ, 7 ngày), biểu đồ, tổng kết hôm nay, và phiên Claude Code nào đang chạy, đã xong, hay đang chờ bạn.
+An app for the Amazfit Bip 6: see your Claude usage (5-hour and 7-day), charts, a summary of today, and which Claude Code sessions are running, finished, or waiting for you.
 
-| Vuốt dọc | Có gì |
+| Swipe up/down | What's there |
 |---|---|
-| Usage | Phần trăm 5 giờ và 7 ngày, giờ reset, số phiên |
-| Phiên | Bấm một phiên để xem chi tiết; vuốt tiếp để xem diễn biến 8 mốc gần nhất |
-| Biểu đồ 5 giờ, 7 ngày | Cửa sổ usage hiện tại, và ước tính lúc chạm 100% |
-| Hôm nay | Lượt hỏi, phiên, thời gian chạy, chi phí, dòng sửa, số dự án |
-| Dự án | 5 dự án tốn nhất hôm nay |
-| Kết nối | Lần cuối tốt, số lỗi liên tiếp, gợi ý sửa, nút **Làm mới** và **Cài đặt** |
+| `Usage` | 5-hour and 7-day percentages, reset times, session count |
+| `Phiên` (Sessions) | Tap a session to see its details; keep swiping to see its last 8 state changes |
+| `Biểu đồ 5 giờ, 7 ngày` (5-hour, 7-day charts) | The current usage window, and an estimate of when it will hit 100% |
+| `Hôm nay` (Today) | Prompts, sessions, running time, cost, lines changed, number of projects |
+| `Dự án` (Projects) | The 5 most expensive projects today |
+| `Kết nối` (Connection) | Last success, consecutive errors, a suggested fix, and the **`Làm mới`** (Refresh) and **`Cài đặt`** (Settings) buttons |
 
-Vuốt phải để quay lại. Widget vuốt cho xem nhanh usage, số phiên, phiên chờ lâu nhất và tuổi của số liệu; nó chỉ hiện số app đã lưu lần cuối.
+Swipe right to go back. The swipe widget gives a quick look at usage, session count, the session that has been waiting longest, and how old the data is; it only shows the numbers the app saved last.
 
-**Cài đặt** trên đồng hồ: hỏi Mac mỗi 10 đến 60 giây; rung khi phiên chờ bạn, khi phiên xong, khi usage 5 giờ hoặc 7 ngày đạt mức bạn chọn (mỗi mức một lần cho tới khi reset); ẩn hiện từng màn. **Chỉ rung khi app đang mở.**
-
-```
-hook + status line của Claude Code -> ~/.claude-monitor -> server trên Mac -> điện thoại (app Zepp) -> đồng hồ
-```
-
-Chỉ lưu và gửi: id phiên, tên thư mục project, trạng thái, thời điểm, tên model và các con số (usage, context, chi phí, thời gian, số dòng). Không có prompt, code hay đường dẫn. Mẫu usage giữ khoảng 8 ngày, mốc trạng thái 3 ngày, chi phí từng phiên 14 ngày.
-
-## 1. Thêm hook và status line
+**`Cài đặt`** on the watch: poll the Mac every 10 to 60 seconds; vibrate when a session is waiting for you, when a session finishes, and when 5-hour or 7-day usage reaches a level you pick (once per level until the reset); show or hide each screen. **It only vibrates while the app is open.**
 
 ```
-node mac/setup.mjs                     # chạy thử: chỉ in phần sẽ thêm
-node mac/setup.mjs --apply             # sao lưu rồi ghi vào ~/.claude/settings.json
-node mac/setup.mjs --remove --apply    # gỡ đúng phần đã thêm
+Claude Code hook + status line -> ~/.claude-monitor -> server on the Mac -> phone (Zepp app) -> watch
 ```
 
-Rồi mở phiên Claude Code mới. Cần Node 24.2 và Claude Code 2.1.335 trở lên (vì có `Interrupt`).
+Only these are stored and sent: session id, project folder name, state, timestamps, model name, and the numbers (usage, context, cost, time, line counts). No prompts, code, or paths. Usage samples are kept for about 8 days, state changes for 3 days, and per-session cost for 14 days.
 
-Mọi thứ khác trong file được giữ nguyên. Nếu bạn đã có status line khác, lệnh sẽ dừng: chọn `--replace-statusline` để thay, hoặc `--keep-statusline` để chỉ thêm hook (khi đó không có usage và chi phí). `--remove` không tự khôi phục status line cũ; lấy lại từ file `.backup-...` bên cạnh. Bản sao lưu chứa mọi thứ trong settings, đừng commit nó. Dùng file khác: `--file=...`.
+## 1. Add the hook and status line
 
-Nâng từ bản 1.2: hook không đổi, chỉ cần chạy lại server và cài lại app.
+```
+node mac/setup.mjs                     # dry run: only prints what would be added
+node mac/setup.mjs --apply             # back up, then write to ~/.claude/settings.json
+node mac/setup.mjs --remove --apply    # remove exactly what was added
+```
 
-| Trạng thái | Khi nào |
+Then start a new Claude Code session. Requires Node 24.2 and Claude Code 2.1.335 or later (because of `Interrupt`).
+
+Everything else in the file is left as it is. If you already have a different status line, the command stops: pick `--replace-statusline` to replace it, or `--keep-statusline` to add only the hooks (then you get no usage or cost). `--remove` does not restore your old status line on its own; get it back from the `.backup-...` file next to it. The backup contains everything in your settings, so don't commit it. To use a different file: `--file=...`.
+
+Upgrading from 1.2: the hooks haven't changed; just restart the server and reinstall the app.
+
+| State | When |
 |---|---|
-| chờ bạn | Xin quyền (Claude Code báo sau khoảng 6 giây), hỏi bạn một câu, hoặc lượt chạy dừng vì lỗi API |
-| đang chạy | Từ lúc bạn gửi prompt, hoặc còn subagent chạy nền |
-| xong | Claude trả lời xong, hoặc bạn bấm Esc |
+| `chờ bạn` (waiting for you) | A permission request (Claude Code reports it after about 6 seconds), a question for you, or a turn that stopped because of an API error |
+| `đang chạy` (running) | From when you send a prompt, or while a subagent is still running in the background |
+| `xong` (done) | Claude has finished replying, or you pressed Esc |
 
-Usage chỉ có với gói Pro, Max hoặc Ultra, sau phản hồi đầu tiên của phiên, và chỉ mới khi Claude Code trên Mac này đang được dùng. Phiên chạy trên web không hiện ở đây.
+Usage is only available on the Pro, Max or Ultra plans, after the session's first response, and it only updates while Claude Code on this Mac is in use. Sessions running on the web don't show up here.
 
-Đóng phiên thì nó biến mất. Phiên chết đột ngột tự ẩn sau 2 giờ (đang chạy) hoặc 12 giờ (còn lại).
+Closing a session makes it disappear. A session that dies unexpectedly hides itself after 2 hours (if running) or 12 hours (otherwise).
 
-### Các con số được tính thế nào
+### How the numbers are calculated
 
-- **Ước tính**: lấy tốc độ trong 1 giờ gần nhất (cửa sổ 5 giờ) hoặc 24 giờ (cửa sổ 7 ngày). Chỉ hiện khi có ít nhất 3 mẫu và đủ 20 phút, hoặc 6 giờ.
-- **Chi phí**: giá API do Claude Code ước tính, không phải tiền bạn trả. Phần phát sinh quanh nửa đêm tính cho ngày có lần cập nhật kế tiếp. Phiên cũ mở lại mà máy chưa từng ghi thì chỉ tính từ lúc đó.
-- **Thời gian chạy**: lúc có ít nhất một phiên đang chạy; nhiều phiên cùng lúc chỉ tính một lần.
-- **Phiên**: mỗi lần `/clear` là một phiên mới. Hai thư mục trùng tên được gộp thành một dự án.
+- **Estimate**: uses the rate over the last 1 hour (5-hour window) or 24 hours (7-day window). Only shown once there are at least 3 samples spanning 20 minutes, or 6 hours.
+- **Cost**: the API price as estimated by Claude Code, not what you actually pay. Cost incurred around midnight is counted toward the day of the next update. An old session that is reopened and was never recorded on this machine is only counted from that point on.
+- **Running time**: time when at least one session is running; several sessions at once are only counted once.
+- **Sessions**: every `/clear` starts a new session. Two folders with the same name are merged into one project.
 
-## 2. Chạy server
+## 2. Run the server
 
 ```
-node mac/server.mjs          # chỉ máy này (127.0.0.1)
-node mac/server.mjs --lan    # mở cho mạng LAN, in ra URL để dùng
+node mac/server.mjs          # this machine only (127.0.0.1)
+node mac/server.mjs --lan    # open to the LAN, prints the URL to use
 ```
 
-Lần đầu server in token; sau đó xem trong `~/.claude-monitor/token`. Đổi token: xóa file đó rồi chạy lại server. Đổi cổng: `--port=9000`. Ctrl+C để dừng.
+The first time, the server prints a token; after that, find it in `~/.claude-monitor/token`. To change the token: delete that file and restart the server. To change the port: `--port=9000`. Ctrl+C to stop.
 
-Server phải chạy suốt thì đồng hồ mới có số mới: tắt terminal là đồng hồ chỉ còn số cũ. Server chỉ đọc, cần token, và với `--lan` chỉ nghe trên IP Wi-Fi của Mac, không mở ra internet.
+The server has to keep running for the watch to get new numbers: close the terminal and the watch only has the old numbers. The server is read-only, requires the token, and with `--lan` only listens on the Mac's Wi-Fi IP; it is not exposed to the internet.
 
-### Chạy ngầm, không cần mở terminal (tuỳ chọn)
+### Run in the background, without a terminal (optional)
 
-macOS tự chạy server mỗi lần đăng nhập và bật lại nếu nó tắt. Tạo `~/Library/LaunchAgents/local.claude-monitor.plist`, thay hai đường dẫn bằng kết quả của `command -v node` và đường dẫn thật tới thư mục này:
+macOS starts the server every time you log in and restarts it if it stops. Create `~/Library/LaunchAgents/local.claude-monitor.plist`, replacing the two paths with the output of `command -v node` and the real path to this folder:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -88,51 +88,51 @@ macOS tự chạy server mỗi lần đăng nhập và bật lại nếu nó t�
 ```
 
 ```
-launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.claude-monitor.plist   # bật
-launchctl kickstart -k gui/$(id -u)/local.claude-monitor                             # chạy lại, ví dụ khi đổi mạng
-launchctl bootout gui/$(id -u)/local.claude-monitor                                  # tắt hẳn
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.claude-monitor.plist   # start
+launchctl kickstart -k gui/$(id -u)/local.claude-monitor                             # restart, e.g. after changing networks
+launchctl bootout gui/$(id -u)/local.claude-monitor                                  # stop for good
 ```
 
-Tắt server đang chạy tay trước khi bật, kẻo hai server tranh một cổng. URL nằm trong `/tmp/claude-monitor.log`.
+Stop any server you started by hand before enabling this, or the two servers will fight over one port. The URL is in `/tmp/claude-monitor.log`.
 
-### Khi IP của Mac đổi
+### When the Mac's IP changes
 
-`--lan` lấy IP Wi-Fi lúc server khởi động. Đổi mạng hoặc router cấp IP mới thì phải chạy lại server và nhập URL mới trong Zepp. Tránh bằng cách cố định IP cho Mac trong router, hoặc dùng Tailscale (xem phần dưới), cách này còn dùng được khi Mac và điện thoại không chung mạng.
+`--lan` picks up the Wi-Fi IP when the server starts. If you change networks or the router hands out a new IP, you have to restart the server and enter the new URL in Zepp. Avoid this by giving the Mac a fixed IP in the router, or by using Tailscale (see below), which also works when the Mac and the phone are not on the same network.
 
-## 3. Cài app và nhập cấu hình
+## 3. Install the app and enter the settings
 
-`npm install`, rồi `zeus preview` và quét QR như `terminal-face`. Trong app Zepp, mở cài đặt của Claude Monitor, nhập URL và token.
+`npm install`, then `zeus preview` and scan the QR code as with `terminal-face`. In the Zepp app, open Claude Monitor's settings and enter the URL and token.
 
-Mở app trên đồng hồ. Màn Kết nối cho biết điện thoại gọi Mac mất bao lâu, và cả vòng mất bao lâu.
+Open the app on the watch. The `Kết nối` screen shows how long the phone takes to reach the Mac, and how long the full round trip takes.
 
-| Đồng hồ báo | Nghĩa là |
+| Watch shows | Meaning |
 |---|---|
-| Chưa cấu hình | Thiếu URL hoặc token |
-| Sai token | Tới được server, token không khớp (401) |
-| Không tới được Mac | Server tắt, sai URL, khác Wi-Fi, hoặc điện thoại chặn http |
-| Mac không trả lời | Hết giờ chờ: Mac ngủ, sai IP hoặc tường lửa |
-| Server đã tắt | Tailscale trả lời nhưng server thì không (HTTP 502) |
-| Phản hồi lạ | Có trả lời nhưng không đúng: sai URL hoặc cổng |
-| Mất kết nối điện thoại | Đồng hồ không hỏi được app Zepp |
+| `Chưa cấu hình` (Not configured) | URL or token is missing |
+| `Sai token` (Wrong token) | The server was reached, but the token doesn't match (401) |
+| `Không tới được Mac` (Can't reach Mac) | Server is off, wrong URL, different Wi-Fi, or the phone blocks http |
+| `Mac không trả lời` (Mac not responding) | Timed out: the Mac is asleep, wrong IP, or a firewall |
+| `Server đã tắt` (Server is off) | Tailscale answered but the server didn't (HTTP 502) |
+| `Phản hồi lạ` (Unexpected response) | Something answered, but not correctly: wrong URL or port |
+| `Mất kết nối điện thoại` (Lost phone connection) | The watch can't reach the Zepp app |
 
-## Nếu chỉ thấy phiên mà không có usage
+## If you only see sessions but no usage
 
-Mac gửi đủ nhưng app Zepp (đã gặp trên iPhone) vẫn chạy code điện thoại của lần cài đầu, kể cả sau khi gỡ và cài lại. Màn Kết nối có dòng `ĐT <phiên bản> nhận: …`; không có dòng đó là điện thoại đang chạy code cũ. Cách đã chữa được: đổi `appId` trong `app.json` sang số mới, gỡ app cũ, cài lại và nhập lại URL, token.
+The Mac sends everything, but the Zepp app (seen on iPhone) keeps running the phone-side code from the first install, even after uninstalling and reinstalling. The `Kết nối` screen has a line `ĐT <phiên bản> nhận: …`; if that line is missing, the phone is running old code. The fix that worked: change `appId` in `app.json` to a new number, uninstall the old app, reinstall, and enter the URL and token again.
 
-## Nếu http trong LAN bị chặn
+## If http on the LAN is blocked
 
-Tài liệu Zepp không nói `http://` có dùng được không. Mở URL đó bằng trình duyệt trên điện thoại: nếu thấy `{"error":"unauthorized"}` mà đồng hồ vẫn báo "Không tới được Mac", thì nhiều khả năng app Zepp chặn http hoặc chưa có quyền Mạng cục bộ (iPhone).
+The Zepp docs don't say whether `http://` works. Open the URL in the phone's browser: if you see `{"error":"unauthorized"}` but the watch still shows `Không tới được Mac`, then most likely the Zepp app is blocking http or doesn't have Local Network permission (iPhone).
 
-Khi đó dùng Tailscale trên cả Mac và điện thoại, chạy server không có `--lan`:
+In that case, use Tailscale on both the Mac and the phone, and run the server without `--lan`:
 
 ```
 node mac/server.mjs
 tailscale serve 8787
 ```
 
-Nhập URL `https://<máy>.<tailnet>.ts.net` mà lệnh in ra.
+Enter the `https://<máy>.<tailnet>.ts.net` URL that the command prints.
 
-## An toàn
+## Security
 
-- `--lan` dùng http không mã hóa: ai trong cùng mạng cũng có thể đọc được token và tên project. Chỉ dùng ở mạng bạn tin tưởng.
-- Không mở server ra internet công khai: không port forwarding, không `tailscale funnel`.
+- `--lan` uses unencrypted http: anyone on the same network can read the token and project names. Only use it on a network you trust.
+- Don't expose the server to the public internet: no port forwarding, no `tailscale funnel`.

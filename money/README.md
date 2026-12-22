@@ -1,49 +1,49 @@
-# Chi tiêu
+# Chi tiêu (Spending)
 
-Ghi chi tiêu nhanh trên Amazfit Bip 6, ngân sách tháng và nhắc hoá đơn hằng tháng. Chạy hoàn toàn trên đồng hồ, không cần điện thoại. Tiền tính bằng VND.
+Quick expense logging on Amazfit Bip 6, a monthly budget and monthly bill reminders. Runs entirely on the watch, no phone needed. Amounts are in VND.
 
-## Ghi một khoản (3 chạm)
+## Logging an expense (3 taps)
 
-1. Chạm mục: Ăn uống, Cà phê, Đi lại, Mua sắm, Hoá đơn, Giải trí, Khác.
-2. Chạm số tiền: các nút như `20k` `50k` `100k`... **cộng dồn** (50k + 20k = 70k). `-5k` / `+5k` chỉnh lẻ, bước tự lớn dần (5k, 10k, 100k, 500k). `Xoá` về 0.
-3. `Lưu`. Vuốt phải để huỷ.
+1. Tap a category: `Ăn uống` (Food), `Cà phê` (Coffee), `Đi lại` (Transport), `Mua sắm` (Shopping), `Hoá đơn` (Bills), `Giải trí` (Entertainment), `Khác` (Other).
+2. Tap the amount: buttons like `20k` `50k` `100k`... **add up** (50k + 20k = 70k). `-5k` / `+5k` fine-tune, and the step grows by itself (5k, 10k, 100k, 500k). `Xoá` (Clear) resets to 0.
+3. `Lưu` (Save). Swipe right to cancel.
 
-Ô `Hoàn tác` ở màn đầu xoá khoản vừa ghi (trong ngày).
+The `Hoàn tác` (Undo) tile on the first screen deletes the expense you just logged (same day).
 
-## Màn hình
+## Screens
 
-Vuốt lên/xuống để đổi màn, vuốt phải để quay lại.
+Swipe up/down to change screens, swipe right to go back.
 
-1. **Ghi nhanh**: tổng hôm nay, tổng tháng, còn được tiêu hôm nay (nếu có ngân sách), 7 mục.
-2. **Hôm nay**: 4 khoản mới nhất. `Chi tiết` mở danh sách cả ngày: chạm một khoản 2 lần để xoá, `Trước` / `Sau` xem ngày khác.
-3. **Tuần này** (từ thứ Hai) theo mục, trung bình mỗi ngày.
-4. **Tháng này** theo mục.
-5. **Ngân sách**: còn lại, mỗi ngày còn được tiêu bao nhiêu, hôm nay còn bao nhiêu. `Đổi ngân sách`; lưu 0 để tắt.
-6. **6 tháng**: cột tổng mỗi tháng. Chạm một cột để xem tháng đó theo mục, rồi `Trước` / `Sau`.
-7. **Hoá đơn**: các hoá đơn sắp đến hạn. Chạm để sửa.
+1. **Quick log**: today's total, month's total, what you can still spend today (if a budget is set), the 7 categories.
+2. **Today**: the 4 latest expenses. `Chi tiết` (Details) opens the full day's list: tap an expense twice to delete it, `Trước` (Previous) / `Sau` (Next) to see other days.
+3. **This week** (from Monday) by category, average per day.
+4. **This month** by category.
+5. **Budget**: amount left, how much you can still spend per day, how much is left for today. `Đổi ngân sách` (Change budget); save 0 to turn it off.
+6. **6 months**: a bar with each month's total. Tap a bar to see that month by category, then `Trước` / `Sau`.
+7. **Bills**: bills coming due. Tap one to edit it.
 
-Widget (vuốt từ mặt đồng hồ): tổng hôm nay và tháng, hoá đơn gần nhất. Chạm một mục là ghi ngay; chạm chỗ khác mở app.
+Widget (swipe from the watch face): today's and the month's totals, the nearest bill. Tapping a category logs right away; tapping elsewhere opens the app.
 
-## Hoá đơn
+## Bills
 
-- Tối đa 8, chọn từ: Điện, Nước, Internet, Điện thoại, Thẻ tín dụng, Tiền nhà, Bảo hiểm, Học phí.
-- Mỗi hoá đơn có ngày hạn (1–31; 31 là ngày cuối của tháng ngắn) và số tiền (không bắt buộc).
-- Nhắc lúc 9:00, trước 3 ngày và đúng ngày hạn, cả khi app đóng. Lần nhắc tự đặt lần sau, tối đa 16 chuông cùng lúc.
-- `Đã trả` (trong app hoặc nút trên thông báo khi chỉ có một hoá đơn) đánh dấu tháng này; nếu có số tiền thì ghi luôn một khoản Hoá đơn. `Bỏ đánh dấu đã trả` xoá khoản đó.
-- Chỉ tính tháng hiện tại: hoá đơn tháng trước chưa trả không còn hiện khi sang tháng mới.
-- Lần đầu thêm hoá đơn, đồng hồ hỏi quyền chuông và thông báo. Nếu từ chối, màn Hoá đơn hiện chữ đỏ và nút `Cho phép`.
+- Up to 8, chosen from: `Điện` (Electricity), `Nước` (Water), `Internet`, `Điện thoại` (Phone), `Thẻ tín dụng` (Credit card), `Tiền nhà` (Rent), `Bảo hiểm` (Insurance), `Học phí` (Tuition).
+- Each bill has a due day (1–31; 31 means the last day of short months) and an amount (optional).
+- Reminders at 9:00, 3 days before and on the due day, even when the app is closed. Each reminder schedules the next one, with at most 16 alarms at a time.
+- `Đã trả` (Paid) (in the app, or the button on the notification when there is only one bill) marks this month; if an amount is set, it also logs a `Hoá đơn` expense. `Bỏ đánh dấu đã trả` (Unmark paid) deletes that expense.
+- Only the current month counts: an unpaid bill from last month no longer shows once the new month starts.
+- The first time you add a bill, the watch asks for alarm and notification permission. If you refuse, the Bills screen shows red text and a `Cho phép` (Allow) button.
 
-## Giới hạn
+## Limits
 
-- Giữ dữ liệu 13 tháng (tháng này và 12 tháng trước), cũ hơn tự xoá.
-- Một khoản tối đa 100.000.000đ. Hoàn tác chỉ một bước.
-- Không đồng bộ với điện thoại.
+- Data is kept for 13 months (this month and the 12 before it); older data is deleted automatically.
+- One expense is at most 100.000.000đ. Undo is only one step.
+- No sync with the phone.
 
-## Lệnh
+## Commands
 
 ```sh
 npm test
-npm run preview                                    # quét QR để cài
-node ../design/make-assets.mjs money               # vẽ lại ảnh (macOS)
-node --no-warnings ../design/mockups.mjs money <dir>   # ảnh mọi màn hình
+npm run preview                                    # scan the QR code to install
+node ../design/make-assets.mjs money               # redraw images (macOS)
+node --no-warnings ../design/mockups.mjs money <dir>   # images of every screen
 ```

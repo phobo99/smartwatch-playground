@@ -1,14 +1,14 @@
-# Aurora (mặt đồng hồ Amazfit Bip 6)
+# Aurora (Amazfit Bip 6 watch face)
 
-Nền đen, quầng sáng màu, giờ lớn (giờ trắng, phút tô dải màu), thứ và ngày, ngày âm lịch kèm hình trăng đúng pha, vòng bước chân và hai ô thông số.
+Black background, a colored glow, large time (white hours, minutes filled with a color gradient), weekday and date, the lunar date (âm lịch) with a moon in the correct phase, a step ring and two data tiles.
 
-- **Đổi màu và thông số:** nhấn giữ mặt đồng hồ > chỉnh sửa. Chạm khung giờ để chọn màu (Cực quang, Tím, Hoàng hôn, Băng). Chạm từng ô bên phải để chọn: nhịp tim, bước chân, pin, calo, nhiệt độ, giấc ngủ, oxy máu, căng thẳng, quãng đường, PAI tuần, đứng dậy.
-- **Chạm trăng / ngày âm:** mở Lịch Âm ở trang hôm nay (app 27102, cần cài trước).
-- **Chạm vòng bước chân:** mở Dev Focus (app 27101, cần cài trước).
-- **Chạm một ô thông số:** mở app hệ thống tương ứng.
-- **Góc trên:** biểu tượng mất Bluetooth (đỏ), không làm phiền, báo thức; chỉ hiện khi đang bật.
-- **Always On:** chỉ giờ và ngày, màu tối, khoảng 7% màn hình sáng.
+- **Change colors and data:** long-press the watch face > edit. Tap the time frame to pick a color (`Cực quang` (Aurora), `Tím` (Purple), `Hoàng hôn` (Sunset), `Băng` (Ice)). Tap each tile on the right to choose: heart rate, steps, battery, calories, temperature, sleep, blood oxygen, stress, distance, weekly PAI, stand.
+- **Tap the moon / lunar date:** opens Lịch Âm (lunar calendar) on today's page (app 27102, must be installed first).
+- **Tap the step ring:** opens Dev Focus (app 27101, must be installed first).
+- **Tap a data tile:** opens the matching system app.
+- **Top corner:** icons for Bluetooth lost (red), do not disturb, alarm; shown only when active.
+- **Always On:** only time and date, in dark colors, about 7% of the screen lit.
 
-Giới hạn: vòng bước chân tính theo mục tiêu bước của đồng hồ, 21 nấc. Ngày âm tính theo giờ Việt Nam, cập nhật lúc qua ngày và khi màn hình sáng lại.
+Limits: the step ring follows the watch's step goal, in 21 steps. The lunar date uses Vietnam time and updates when the day changes and when the screen turns back on.
 
-Đổi màu hoặc bố cục: sửa `utils/layout.js`, rồi chạy (macOS) `npm run assets`, `npm test`, `npm run mockups -- <thư mục>` để xem ảnh mọi màn hình.
+To change colors or layout: edit `utils/layout.js`, then run (macOS) `npm run assets`, `npm test`, `npm run mockups -- <dir>` to see images of every screen.

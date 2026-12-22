@@ -1,43 +1,43 @@
-# Uống nước
+# Water
 
-Theo dõi lượng nước uống mỗi ngày trên Amazfit Bip 6: một chạm thêm một cốc, mục tiêu, biểu đồ 7 ngày, chuỗi ngày, nhắc uống cả khi app đã đóng. Chạy hoàn toàn trên đồng hồ, không cần điện thoại.
+Track how much water you drink each day on the Amazfit Bip 6: one tap adds a cup, plus a goal, a 7-day chart, a streak, and drink reminders that work even when the app is closed. Runs entirely on the watch, no phone needed.
 
-## Màn hình và cử chỉ
+## Screens and gestures
 
-Vuốt lên/xuống để đổi màn, vuốt phải để quay lại.
+Swipe up/down to change screens, swipe right to go back.
 
-1. **Hôm nay**: vòng tiến độ, số ml so với mục tiêu, số cốc. `+1 cốc · 250 ml` thêm một cốc, `Hoàn tác` bỏ cốc mới nhất. Dòng dưới: còn bao nhiêu ml và giờ nhắc tới, hoặc chuỗi ngày khi đã đạt mục tiêu.
-2. **Các cốc hôm nay**: dải 0h-24h đánh dấu từng cốc, danh sách giờ và lượng (mới nhất trước).
-3. **7 ngày**: biểu đồ theo lít (xanh nhạt = đạt mục tiêu, vạch ngang = mục tiêu), chuỗi ngày, trung bình, số ngày đạt. Bấm một cột để xem ngày đó, rồi `Trước` / `Sau`.
-4. **Cài đặt**: 4 ô.
+1. **`Hôm nay`** (Today): progress ring, ml so far against the goal, number of cups. `+1 cốc · 250 ml` (+1 cup) adds a cup, `Hoàn tác` (Undo) removes the latest cup. Bottom line: how many ml are left and when the next reminder is due, or the streak once the goal is reached.
+2. **`Các cốc hôm nay`** (Today's cups): a 0h-24h strip marking each cup, and a list of times and amounts (newest first).
+3. **`7 ngày`** (7 days): chart in liters (light blue = goal reached, horizontal line = goal), streak, average, number of days the goal was reached. Tap a bar to see that day, then `Trước` (Previous) / `Sau` (Next).
+4. **`Cài đặt`** (Settings): 4 tiles.
 
-Widget (vuốt từ mặt đồng hồ): vòng tiến độ và nút `+1 cốc` ghi ngay; chạm chỗ khác để mở app.
+Widget (swipe from the watch face): progress ring and a `+1 cốc` button that logs immediately; tap anywhere else to open the app.
 
-## Cài đặt
+## Settings
 
-- **Mục tiêu**: 1000 đến 5000 ml, bước 250 (mặc định 2000). Đổi mục tiêu áp dụng cho hôm nay; ngày cũ giữ mục tiêu của ngày đó.
-- **Cỡ cốc**: 150, 250, 350, 500 ml (mặc định 250).
-- **Nhắc uống**: bật/tắt (mặc định tắt), mỗi 1 giờ, 1,5 giờ hoặc 2 giờ.
-- **Giờ thức**: bắt đầu 5:00-12:00, kết thúc 16:00-24:00, bước 30 phút (mặc định 8:00-22:00).
+- **`Mục tiêu`** (Goal): 1000 to 5000 ml, in steps of 250 (default 2000). Changing the goal applies to today; past days keep the goal they had.
+- **`Cỡ cốc`** (Cup size): 150, 250, 350, 500 ml (default 250).
+- **`Nhắc uống`** (Drink reminders): on/off (default off), every 1 hour, 1.5 hours or 2 hours.
+- **`Giờ thức`** (Waking hours): start 5:00-12:00, end 16:00-24:00, in 30-minute steps (default 8:00-22:00).
 
-## Nhắc uống
+## Drink reminders
 
-- Nhắc sau N phút kể từ cốc gần nhất (hoặc từ lúc đổi cài đặt nhắc), rồi cứ N phút một lần nếu vẫn chưa uống. Uống một cốc là tính lại từ đầu.
-- Chỉ nhắc trong giờ thức. Buổi sáng, lần nhắc đầu là giờ bắt đầu + N. Đạt mục tiêu thì hôm đó không nhắc nữa.
-- Đặt sẵn tối đa 10 chuông; mỗi lần chuông reo, app-service tự đặt thêm một chuông nên chuỗi chạy mãi khi app đóng.
-- Lần đầu bật nhắc, đồng hồ hỏi quyền báo thức và thông báo. Từ chối thì màn hình báo đỏ và có nút `Cấp quyền`.
+- A reminder fires N minutes after the latest cup (or after the reminder settings were changed), then every N minutes as long as you still haven't drunk. Drinking a cup resets the count.
+- Reminders only fire during waking hours. In the morning, the first reminder is at start time + N. Once the goal is reached, there are no more reminders that day.
+- Up to 10 alarms are scheduled ahead; each time an alarm fires, the app-service schedules one more, so the chain keeps running while the app is closed.
+- The first time you turn reminders on, the watch asks for alarm and notification permission. If you refuse, the screen shows a red warning and a `Cấp quyền` (Grant permission) button.
 
-## Giới hạn
+## Limits
 
-- Lưu chi tiết 60 ngày; chuỗi ngày vẫn đếm tiếp khi dài hơn 60 ngày.
-- Tối đa 40 cốc mỗi ngày. Không sửa hay xoá cốc cũ, chỉ hoàn tác cốc mới nhất của hôm nay.
-- Mốc 24:00 nghĩa là đến nửa đêm; lần nhắc muộn nhất là lần cuối trước 24:00.
+- Details are kept for 60 days; the streak keeps counting beyond 60 days.
+- At most 40 cups per day. Past cups cannot be edited or deleted; only today's latest cup can be undone.
+- The 24:00 end time means until midnight; the latest reminder is the last one before 24:00.
 
-## Lệnh
+## Commands
 
 ```sh
 npm test
-npm run preview                    # quét QR để cài
-npm run assets                     # vẽ lại ảnh và preview widget (macOS)
-node --no-warnings ../design/mockups.mjs water <dir>   # contact sheet mọi màn hình
+npm run preview                    # scan the QR code to install
+npm run assets                     # redraw images and the widget preview (macOS)
+node --no-warnings ../design/mockups.mjs water <dir>   # contact sheet of every screen
 ```

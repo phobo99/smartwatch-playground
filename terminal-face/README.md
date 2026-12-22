@@ -1,9 +1,9 @@
-# Terminal (mặt đồng hồ Amazfit Bip 6)
+# Terminal (Amazfit Bip 6 watch face)
 
-- **Đổi màu và thông số:** nhấn giữ mặt đồng hồ > chỉnh sửa. Chạm khung giờ để đổi màu (xanh, cam, trắng, lam). Chạm từng dòng để chọn một trong 12 thông số.
-- **Chạm một dòng thông số:** mở app hệ thống tương ứng.
-- **Chạm ngày âm:** mở Lịch Âm. `[focus]` `[claude]` mở Dev Focus và Claude Monitor (cần cài trước).
-- **Góc trên:** `alm` có báo thức, `dnd` không làm phiền, `!bt` mất Bluetooth.
-- **Always On:** chỉ giờ và ngày, dưới 10% màn hình.
+- **Change color and data fields:** long-press the watch face > edit. Tap the time frame to change color (green, orange, white, blue). Tap each line to choose one of 12 data fields.
+- **Tap a data line:** opens the matching system app.
+- **Tap the lunar date:** opens Lịch Âm. `[focus]` `[claude]` open Dev Focus and Claude Monitor (must be installed first).
+- **Top corner:** `alm` alarm set, `dnd` do not disturb, `!bt` Bluetooth lost.
+- **Always On:** only time and date, under 10% of the screen.
 
-Đổi màu hoặc bố cục: sửa `utils/layout.js`, chạy `npm run assets` (macOS), `npm test`, rồi `zeus preview`.
+To change colors or layout: edit `utils/layout.js`, run `npm run assets` (macOS), `npm test`, then `zeus preview`.
