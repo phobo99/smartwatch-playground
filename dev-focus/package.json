@@ -1,0 +1,12 @@
+{
+  "name": "dev-focus",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs dev-focus && node --no-warnings ../design/mockups.mjs dev-focus",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}

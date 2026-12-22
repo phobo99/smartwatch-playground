@@ -1,0 +1,12 @@
+{
+  "name": "water",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs water && node --no-warnings ../design/mockups.mjs water",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}

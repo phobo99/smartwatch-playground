@@ -1,0 +1,82 @@
+agenda|n|uh-JEN-duh|chương trình họp|Let's go through the agenda first.
+deadline|n||hạn chót|The deadline for this report is Friday.
+attach|v|uh-TACH|đính kèm|I'll attach the slides to the email.
+feedback|n||góp ý, phản hồi|Any feedback on the proposal?
+update|n||thông tin cập nhật|Any updates since yesterday?
+let me know|ph||cho tôi biết|Let me know if you have any questions.
+ASAP|ph|AY-sap|càng sớm càng tốt|Please send me the file ASAP.
+FYI|ph|ef-wy-EYE|để bạn biết|FYI, the client moved the meeting.
+reschedule|v|ree-SKED-jool|dời lịch, đổi lịch|Can we reschedule the call to Monday?
+action item|n||việc cần làm sau họp|Who owns this action item?
+clarify|v|KLAR-uh-fy|làm rõ|Could you clarify what you mean?
+postpone|v|pohst-POHN|hoãn lại|We need to postpone the demo.
+confirm|v||xác nhận|Can you confirm the meeting time?
+available|adj|uh-VAY-luh-bul|rảnh, có mặt|Are you available at 10 tomorrow?
+invite|n|IN-vyte|lời mời họp|I just sent you a calendar invite.
+stand-up|n||họp đứng hằng ngày|Our stand-up starts at 9:30.
+blocker|n||vấn đề gây cản trở|Do you have any blockers today?
+acknowledge|v|ak-NOL-ij|xác nhận đã nhận|Please acknowledge this email when you can.
+on the same page|ph||cùng hiểu một ý|Let's make sure we're on the same page.
+align|v|uh-LYNE|thống nhất, đồng bộ|Let's align on the scope before we start.
+as per|ph||theo như|As per our call, here is the summary.
+heads-up|n||báo trước, lưu ý trước|Thanks for the heads-up about the delay.
+attachment|n|uh-TACH-ment|tệp đính kèm|Please check the attachment for details.
+forward|v||chuyển tiếp|I'll forward you the client's email.
+cc|v|see-SEE|gửi kèm bản sao|Please cc my manager on that email.
+regarding|ph|rih-GAR-ding|về việc, liên quan đến|I'm writing regarding the invoice.
+EOD|ph|ee-oh-DEE|cuối ngày làm việc|I'll send it by EOD.
+ETA|n|ee-tee-AY|thời gian dự kiến xong|What's the ETA on the report?
+recap|n|REE-kap|tóm tắt lại|Here is a quick recap of today's call.
+minutes|n|MIN-its|biên bản họp|Who is taking the minutes today?
+take notes|ph||ghi chép|Can someone take notes today?
+mute|v|MYOOT|tắt mic|Sorry, I was on mute.
+share your screen|ph||chia sẻ màn hình|Can you share your screen, please?
+time zone|n||múi giờ|We are in different time zones.
+sync|n|SINK|buổi trao đổi nhanh|Can we have a quick sync at 3?
+touch base|ph||trao đổi nhanh|Let's touch base after lunch.
+on track|ph||đúng tiến độ|Is the project still on track?
+behind schedule|ph||chậm tiến độ|We are two days behind schedule.
+running late|ph||đến trễ|Sorry, I'm running late.
+urgent|adj|UR-jent|khẩn cấp|This is urgent, please call me back.
+timeline|n||mốc thời gian, tiến độ|Can you share the timeline with the client?
+invoice|n|IN-voys|hóa đơn|Please send the invoice to our finance team.
+status|n|STAT-us|tình trạng|What is the status of the contract?
+brief|v||tóm tắt để ai đó nắm việc|Can you brief the new member on the project?
+workload|n|WURK-lohd|khối lượng công việc|My workload is heavy this sprint.
+stakeholder|n|STAYK-hohl-der|bên liên quan|We need approval from all stakeholders.
+approve|v|uh-PROOV|phê duyệt|The client approved the new design.
+proposal|n|pruh-POH-zul|đề xuất|I'll send the proposal by tomorrow.
+concern|n|kun-SURN|mối lo ngại|Do you have any concerns about the plan?
+raise|v||nêu ra|I'd like to raise one more point.
+summarize|v|SUM-uh-ryze|tóm tắt|Can you summarize the main points?
+prioritize|v|pry-OR-uh-tyze|ưu tiên làm trước|We should prioritize the client's request.
+keep me posted|ph||báo tôi khi có tin|Keep me posted on the progress.
+keep in the loop|ph||cập nhật thông tin cho ai|Please keep me in the loop.
+noted|adj||đã ghi nhận|Noted, thanks for letting me know.
+sorry for the delay|ph||xin lỗi vì trả lời trễ|Sorry for the delay in my reply.
+kindly|adv|KYND-lee|vui lòng (lịch sự)|Kindly review the attached document.
+best regards|ph||trân trọng (cuối email)|Best regards, Minh.
+for your reference|ph||để bạn tham khảo|I attached the old report for your reference.
+at your convenience|ph||khi nào bạn tiện|Please reply at your convenience.
+reminder|n||lời nhắc|Just a friendly reminder about tomorrow.
+thread|n|THRED|chuỗi tin nhắn|Let's continue in this thread.
+draft|n||bản nháp|I'll share a draft of the email.
+recipient|n|rih-SIP-ee-ent|người nhận|Check the recipients before you send.
+out of office|ph||nghỉ, không có ở văn phòng|I'll be out of office next Monday.
+overdue|adj|oh-ver-DOO|quá hạn|The invoice is two weeks overdue.
+double-booked|adj||bị trùng lịch|Sorry, I'm double-booked this afternoon.
+hard stop|n||phải dừng đúng giờ|I have a hard stop at 5.
+one-on-one|n||họp riêng 1-1|I have a one-on-one with my lead.
+all-hands|n||họp toàn công ty|The CEO spoke at the all-hands.
+attendee|n|at-en-DEE|người tham dự|All attendees received the slides.
+presentation|n||bài thuyết trình|Your presentation was very clear.
+Q&A|n|kyoo-and-AY|phần hỏi đáp|We'll leave ten minutes for Q&A.
+the floor is yours|ph||mời bạn trình bày|Thanks, Linh, the floor is yours.
+quick question|ph||hỏi nhanh một chút|Quick question about the budget.
+good point|ph||ý hay|That's a good point, I agree.
+elaborate|v|ih-LAB-uh-rayt|nói rõ hơn|Could you elaborate on that idea?
+interrupt|v|in-tuh-RUPT|ngắt lời|Sorry to interrupt, but we're out of time.
+bear with me|ph||chờ tôi một chút|Bear with me, I'm sharing my screen.
+consensus|n|kun-SEN-sus|sự đồng thuận|We reached a consensus on the design.
+deliverable|n|dih-LIV-er-uh-bul|sản phẩm bàn giao|The deliverables are due next week.
+tentative|adj|TEN-tuh-tiv|tạm thời, chưa chắc chắn|I sent a tentative invite for Thursday.

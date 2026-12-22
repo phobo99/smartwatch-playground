@@ -1,0 +1,100 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27102,
+    "appName": "Lich Am",
+    "appType": "app",
+    "version": {
+      "code": 5,
+      "name": "3.1.1"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Vietnamese lunar calendar with events, checklists, call-home tracking, reminders and a date converter"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "device:os.notification",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/today",
+            "page/month",
+            "page/day",
+            "page/events",
+            "page/mine",
+            "page/edit",
+            "page/convert",
+            "page/reminders",
+            "page/todo",
+            "page/prep",
+            "page/items",
+            "page/calls",
+            "page/call"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Lịch Âm",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Lịch Âm"
+                },
+                "vi-VN": {
+                  "name": "Lịch Âm"
+                }
+              }
+            }
+          ]
+        },
+        "app-service": {
+          "services": [
+            "app-service/remind"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Lịch Âm"
+    },
+    "vi-VN": {
+      "appName": "Lịch Âm"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

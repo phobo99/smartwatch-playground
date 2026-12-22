@@ -1,0 +1,90 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27105,
+    "appName": "Uống nước",
+    "appType": "app",
+    "version": {
+      "code": 2,
+      "name": "1.0.1"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Water intake tracker with reminders"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "device:os.notification",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/day",
+            "page/settings"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Uống nước",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Uống nước"
+                },
+                "vi-VN": {
+                  "name": "Uống nước"
+                }
+              }
+            }
+          ]
+        },
+        "app-service": {
+          "services": [
+            "app-service/remind"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Uống nước"
+    },
+    "vi-VN": {
+      "appName": "Uống nước"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

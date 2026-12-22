@@ -1,0 +1,15 @@
+{
+  "name": "pr-radar",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs pr-radar && node --no-warnings ../design/mockups.mjs pr-radar",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "dependencies": {
+    "@zeppos/zml": "0.0.38"
+  }
+}

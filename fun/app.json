@@ -1,0 +1,90 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27113,
+    "appName": "Vui",
+    "appType": "app",
+    "version": {
+      "code": 4,
+      "name": "1.0.3"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Countdowns, random pickers and a daily quiz"
+  },
+  "permissions": [
+    "device:os.local_storage",
+    "device:os.accelerometer"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/countdowns",
+            "page/countdown",
+            "page/add",
+            "page/date",
+            "page/lunch",
+            "page/dishes",
+            "page/random",
+            "page/quiz"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Vui",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Vui"
+                },
+                "vi-VN": {
+                  "name": "Vui"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Vui"
+    },
+    "vi-VN": {
+      "appName": "Vui"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

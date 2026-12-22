@@ -1,0 +1,11 @@
+{
+  "name": "aurora-face",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs aurora-face",
+    "mockups": "node --no-warnings ../design/mockups.mjs aurora-face",
+    "test": "node --test test/*.test.mjs"
+  }
+}

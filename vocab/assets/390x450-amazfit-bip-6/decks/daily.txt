@@ -1,0 +1,82 @@
+no worries|ph||không sao đâu, đừng lo|No worries, I'll save you a seat.
+grab a bite|ph||ăn nhanh chút gì đó|Want to grab a bite after work?
+awkward|adj|AWK-werd|ngượng ngùng, khó xử|That silence in the lift was so awkward.
+exhausted|adj|ig-ZAW-stid|kiệt sức, mệt lả|I'm exhausted after that long week.
+recommend|v|rek-uh-MEND|giới thiệu, gợi ý|Can you recommend a good pho place?
+convenient|adj|kun-VEE-nee-unt|tiện lợi, thuận tiện|Is Friday morning convenient for you?
+commute|n|kuh-MYOOT|quãng đường đi làm hằng ngày|My commute takes forty minutes by bus.
+appointment|n||cuộc hẹn (bác sĩ, dịch vụ)|I have a dentist appointment at four.
+refund|n|REE-fund|tiền hoàn lại|I asked the shop for a full refund.
+hang in there|ph||cố lên, ráng chịu đựng|Hang in there, the weekend is close!
+how's it going|ph||dạo này sao rồi|Hey Minh, how's it going?
+not bad|ph||cũng được, không tệ|Not bad, just a bit busy this week.
+take care|ph||giữ gìn sức khỏe nhé|See you Monday, take care!
+my treat|ph||để tôi mời|Put your wallet away, lunch is my treat.
+split the bill|ph||chia tiền hóa đơn|Shall we split the bill tonight?
+it's up to you|ph||tùy bạn quyết định|Pizza or noodles? It's up to you.
+sounds good|ph||nghe được đấy, ok|Lunch at noon? Sounds good.
+starving|adj|STAR-ving|đói cồn cào|I skipped breakfast and I'm starving.
+delicious|adj|dih-LISH-us|ngon tuyệt|This bun cha is delicious!
+spicy|adj||cay, có vị cay|Is the soup too spicy for you?
+reservation|n|rez-er-VAY-shun|sự đặt chỗ trước|I made a reservation for six people.
+takeaway|n||đồ ăn mang về|Let's get takeaway and eat at our desks.
+receipt|n|rih-SEET|hóa đơn, biên lai|Can I get a receipt for this, please?
+discount|n||giảm giá|Do you give a discount for students?
+on sale|ph||đang giảm giá|These headphones are on sale today.
+afford|v|uh-FORD|đủ tiền mua|I can't afford a new laptop this month.
+expensive|adj|ik-SPEN-siv|đắt|Coffee here is a bit expensive.
+cheap|adj||rẻ|The street food near the office is cheap.
+cash|n||tiền mặt|Do you take cash or only cards?
+change|n||tiền thối lại|Sorry, I don't have change for that.
+exchange|v|iks-CHAYNJ|đổi (hàng, tiền)|Can I exchange this shirt for a larger size?
+size|n||cỡ, kích thước|Do you have this in a smaller size?
+out of stock|ph||hết hàng|Sorry, that size is out of stock.
+fitting room|n||phòng thử đồ|The fitting room is at the back.
+headache|n|HED-ayk|đau đầu|I have a headache from the screen.
+sore throat|n||đau họng|I've had a sore throat since Sunday.
+fever|n|FEE-ver|sốt|Stay home if you have a fever.
+medicine|n|MED-uh-sin|thuốc|Did you take your medicine today?
+pharmacy|n|FAR-muh-see|hiệu thuốc|There's a pharmacy next to the office.
+under the weather|ph||hơi mệt, không khỏe|I'm a bit under the weather today.
+get well soon|ph||mau khỏe nhé|Sorry you're sick, get well soon!
+stressed|adj||căng thẳng|I feel stressed before big releases.
+anxious|adj|ANGK-shus|lo lắng, bồn chồn|I get anxious before job interviews.
+relieved|adj|rih-LEEVD|nhẹ nhõm|I was relieved when the test passed.
+upset|adj||buồn, khó chịu|She was upset about the late reply.
+annoyed|adj|uh-NOYD|bực mình|I get annoyed when the bus is late.
+thrilled|adj||rất vui mừng|I'm thrilled about the new job!
+grateful|adj||biết ơn|I'm grateful for your help today.
+embarrassed|adj|im-BAR-ust|xấu hổ, ngượng|I was embarrassed when my mic was on.
+homesick|adj||nhớ nhà|He felt homesick during his trip.
+would you mind|ph||phiền bạn... được không|Would you mind closing the window?
+could you please|ph||bạn làm ơn... được không|Could you please pass me the salt?
+excuse me|ph||xin lỗi, cho hỏi|Excuse me, is this seat taken?
+pardon|ph|PAR-dn|xin lỗi, nói lại được không|Pardon? I didn't catch that.
+help yourself|ph||cứ tự nhiên dùng|There are snacks in the kitchen, help yourself!
+it depends|ph||còn tùy|Will I join? It depends on the weather.
+by the way|ph||nhân tiện|By the way, the new cafe is open.
+fair enough|ph||cũng hợp lý|You're tired? Fair enough, go home.
+make sense|ph||có lý, hiểu được|Does that make sense to you?
+afraid not|ph||e là không, tiếc là không|Is there any cake left? Afraid not.
+long time no see|ph||lâu rồi không gặp|Long time no see! How are you?
+small talk|n||chuyện phiếm xã giao|I'm not great at small talk.
+weekend plans|n||kế hoạch cuối tuần|Any weekend plans?
+day off|n||ngày nghỉ|I'm taking a day off on Friday.
+traffic jam|n||kẹt xe|Sorry I'm late, there was a traffic jam.
+rush hour|n||giờ cao điểm|Avoid the bridge during rush hour.
+crowded|adj||đông đúc|The metro is so crowded at eight.
+nearby|adv|neer-BY|gần đây|Is there an ATM nearby?
+directions|n|dih-REK-shunz|chỉ đường|Can you give me directions to the station?
+luggage|n|LUG-ij|hành lý|My luggage is still at the hotel.
+itinerary|n|eye-TIN-uh-rer-ee|lịch trình chuyến đi|I'll share the trip itinerary tonight.
+souvenir|n|soo-vuh-NEER|quà lưu niệm|I bought a souvenir for my mom.
+jet lag|n||mệt do lệch múi giờ|I still have jet lag from my trip.
+budget|n|BUJ-it|ngân sách, tiền dự trù|What's your budget for the trip?
+schedule|n|SKEJ-ool|lịch|My schedule is packed this week.
+weather|n|WETH-er|thời tiết|The weather is lovely today.
+humid|adj|HYOO-mid|ẩm ướt, oi|Saigon is so humid in May.
+chilly|adj||se lạnh|It's chilly this morning, bring a jacket.
+cozy|adj|KOH-zee|ấm cúng|This cafe is small but cozy.
+neighborhood|n|NAY-ber-hood|khu phố|I love my quiet neighborhood.
+what a shame|ph||tiếc quá|You missed the party? What a shame.
+fingers crossed|ph||cầu mong may mắn|Fingers crossed for your interview!

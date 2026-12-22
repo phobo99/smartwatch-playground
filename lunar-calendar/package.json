@@ -1,0 +1,12 @@
+{
+  "name": "lunar-calendar",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs lunar-calendar && node --no-warnings ../design/mockups.mjs lunar-calendar",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}

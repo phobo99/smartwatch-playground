@@ -1,0 +1,12 @@
+{
+  "name": "habits",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs habits && node --no-warnings ../design/mockups.mjs habits",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}

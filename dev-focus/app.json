@@ -1,0 +1,93 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27101,
+    "appName": "Dev Focus",
+    "appType": "app",
+    "version": {
+      "code": 6,
+      "name": "3.1.1"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Pomodoro timer with break exercises, 20-20-20 eye reminders and statistics"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "device:os.notification",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/label",
+            "page/day",
+            "page/settings",
+            "page/exercise"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Dev Focus",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Dev Focus"
+                },
+                "vi-VN": {
+                  "name": "Dev Focus"
+                }
+              }
+            }
+          ]
+        },
+        "app-service": {
+          "services": [
+            "app-service/phase-end",
+            "app-service/eye"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Dev Focus"
+    },
+    "vi-VN": {
+      "appName": "Dev Focus"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

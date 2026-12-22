@@ -1,0 +1,90 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 27112,
+    "appName": "Claude Monitor",
+    "appType": "app",
+    "version": {
+      "code": 8,
+      "name": "3.0.3"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Claude Code usage and sessions"
+  },
+  "permissions": [
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "4.0",
+      "target": "4.0",
+      "minVersion": "4.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/sessions",
+            "page/session",
+            "page/settings"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Claude Monitor",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Claude Monitor"
+                },
+                "vi-VN": {
+                  "name": "Claude Monitor"
+                }
+              }
+            }
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Claude Monitor"
+    },
+    "vi-VN": {
+      "appName": "Claude Monitor"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

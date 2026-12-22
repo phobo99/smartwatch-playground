@@ -1,0 +1,82 @@
+deploy|v|dih-PLOY|triển khai (lên server)|We deploy to production every Friday.
+bug|n||lỗi phần mềm|I found a bug in the login page.
+feature|n||tính năng|This feature ships next sprint.
+release|n||bản phát hành|The new release fixed the crash.
+refactor|v|ree-FAK-ter|tái cấu trúc mã|Let's refactor this function first.
+merge|v||gộp (mã nguồn)|Please merge my branch after review.
+commit|n||lần lưu thay đổi mã|Each commit should do one thing.
+branch|n||nhánh mã nguồn|Create a new branch for this fix.
+pull request|n||yêu cầu gộp mã|I opened a pull request for the fix.
+code review|n||rà soát mã|Can you do a code review for my change?
+conflict|n|KON-flikt|xung đột (mã)|Fix the merge conflict before you push.
+debug|v||gỡ lỗi|I spent all morning trying to debug this.
+reproduce|v|ree-pruh-DOOS|tái hiện (lỗi)|I can't reproduce the bug on my phone.
+log|n||nhật ký hệ thống|Check the logs for the error message.
+crash|v||bị sập, văng ứng dụng|The app crashes when I rotate the screen.
+rollback|n||quay lui phiên bản|We did a rollback after the error spike.
+hotfix|n||bản vá khẩn cấp|We pushed a hotfix for the payment bug.
+patch|n||bản vá|This patch fixes a security hole.
+environment|n|en-VY-run-munt|môi trường (chạy)|It only fails in the test environment.
+staging|n||môi trường thử trước khi lên thật|Test it on staging before release.
+production|n||môi trường thật|Never test directly on production!
+dependency|n|dih-PEN-dun-see|thư viện phụ thuộc|Update this dependency to fix the issue.
+library|n|LY-brer-ee|thư viện|We use a library to parse dates.
+framework|n||khung phát triển|Which framework does your team use?
+repository|n|rih-POZ-ih-tor-ee|kho mã nguồn|Clone the repository and run the tests.
+build|n||bản dựng|The build is green now.
+pipeline|n||quy trình tự động (CI/CD)|The pipeline failed on the lint step.
+unit test|n||kiểm thử đơn vị|Please add a unit test for this case.
+test coverage|n||độ bao phủ kiểm thử|Our test coverage is only 60 percent.
+flaky|adj|FLAY-kee|chập chờn, lúc được lúc không|That test is flaky, just rerun it.
+backlog|n||danh sách việc tồn đọng|Put that idea in the backlog for now.
+estimate|n||ước lượng|My estimate is three days for this task.
+priority|n|pry-OR-uh-tee|mức độ ưu tiên|This bug is our top priority.
+requirement|n|rih-KWY-er-munt|yêu cầu|The requirements changed again.
+scope|n||phạm vi|That feature is out of scope for now.
+implement|v||triển khai, hiện thực hóa|I'll implement the new filter today.
+edge case|n||trường hợp biên|Empty input is an edge case we missed.
+workaround|n|WERK-uh-rownd|cách xử lý tạm|Restarting the app is a workaround for now.
+regression|n|rih-GRESH-un|lỗi phát sinh lại sau thay đổi|This change caused a regression in search.
+tech debt|n||nợ kỹ thuật|We need a sprint to pay down tech debt.
+legacy|adj|LEG-uh-see|cũ, kế thừa từ trước|Nobody wants to touch the legacy code.
+deprecate|v|DEP-ruh-kayt|ngừng hỗ trợ dần|We will deprecate the old API in June.
+latency|n|LAY-tun-see|độ trễ|API latency went up after the update.
+throughput|n|THROO-poot|thông lượng|The new queue doubled our throughput.
+bottleneck|n|BOT-l-nek|điểm nghẽn|The database is our main bottleneck.
+optimize|v|OP-tuh-myz|tối ưu hóa|We should optimize the image loading.
+scalable|adj|SKAY-luh-bul|có khả năng mở rộng|We need a scalable design for growth.
+timeout|n||hết thời gian chờ|The request failed with a timeout.
+cache|n|KASH|bộ nhớ đệm|Clear the cache and try again.
+query|n|KWEER-ee|truy vấn|This query is too slow on big tables.
+endpoint|n||điểm cuối API|Add a new endpoint for user settings.
+payload|n||dữ liệu gửi kèm|The payload is missing the user ID.
+schema|n|SKEE-muh|lược đồ dữ liệu|We changed the database schema today.
+migration|n|my-GRAY-shun|chuyển đổi dữ liệu|Run the migration before you deploy.
+config|n||cấu hình|The config file has the wrong port.
+credentials|n|kruh-DEN-shulz|thông tin đăng nhập|Never commit credentials to Git.
+authenticate|v|aw-THEN-tih-kayt|xác thực|The app must authenticate every request.
+permission|n||quyền truy cập|I don't have permission to edit this repo.
+vulnerability|n|vul-nuh-BIL-i-tee|lỗ hổng bảo mật|The scanner found a vulnerability.
+validate|v|VAL-ih-dayt|kiểm tra hợp lệ|Always validate user input on the server.
+parse|v||phân tích cú pháp|We parse the JSON response on the client.
+syntax|n||cú pháp|There is a syntax error on line 12.
+outage|n|OW-tij|sự cố ngừng dịch vụ|The outage lasted about two hours.
+incident|n||sự cố|We wrote a report about the incident.
+downtime|n||thời gian ngừng hoạt động|We planned ten minutes of downtime.
+uptime|n||thời gian hoạt động liên tục|Our uptime this month was 99.9 percent.
+root cause|n||nguyên nhân gốc|We found the root cause of the crash.
+postmortem|n|pohst-MOR-tum|báo cáo phân tích sau sự cố|Let's write a postmortem for the outage.
+monitor|v||giám sát|We monitor CPU usage on every server.
+alert|n|uh-LERT|cảnh báo|I got an alert at 3 a.m. last night.
+threshold|n|THRESH-hohld|ngưỡng|The alert fires above a 90% threshold.
+integration|n||sự tích hợp|The Slack integration is broken again.
+robust|adj|roh-BUST|vững chắc, ổn định|We need more robust error handling.
+reliable|adj||đáng tin cậy|The new server is much more reliable.
+maintainable|adj|mayn-TAY-nuh-bul|dễ bảo trì|Small functions make code maintainable.
+trade-off|n||sự đánh đổi|Speed versus memory is a trade-off.
+concurrency|n|kun-KER-un-see|xử lý đồng thời|Concurrency bugs are hard to find.
+race condition|n||lỗi tranh chấp luồng|This is a race condition between threads.
+memory leak|n||rò rỉ bộ nhớ|The app is slow because of a memory leak.
+feature flag|n||cờ bật tắt tính năng|Hide the new screen behind a feature flag.
+boilerplate|n|BOY-ler-playt|mã khuôn mẫu lặp lại|The template removes a lot of boilerplate.
+throttle|v|THROT-l|giới hạn tốc độ|The API will throttle you after 100 calls.

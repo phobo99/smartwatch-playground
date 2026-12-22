@@ -1,0 +1,31 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 26616,
+    "appName": "Aurora",
+    "appType": "watchface",
+    "version": { "code": 1, "name": "1.0.0" },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Aurora watch face: big time, Vietnamese lunar date with moon phase, step ring"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": { "compatible": "2.1.0", "target": "2.1.0", "minVersion": "2.1.0" }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "watchface": { "path": "watchface/index", "main": 1, "editable": 1, "lockscreen": 1, "hightCost": 0 }
+      },
+      "platforms": [
+        { "name": "PamirW", "deviceSource": 9765121 },
+        { "name": "Pamir", "deviceSource": 9765120 },
+        { "name": "PamirW64", "deviceSource": 10158337 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": { "en-US": { "appName": "Aurora" } },
+  "defaultLanguage": "en-US"
+}

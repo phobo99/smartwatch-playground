@@ -1,0 +1,82 @@
+follow up|pv|fol-oh-UP|theo dõi tiếp, hỏi lại|I'll follow up with the client tomorrow.
+set up|pv|set-UP|thiết lập, cài đặt|Can you set up the dev environment for him?
+figure out|pv|FIG-yer-OWT|tìm ra, hiểu ra|I can't figure out why the build fails.
+roll out|pv|rohl-OWT|triển khai, phát hành dần|We will roll out the new feature next week.
+come up with|pv|kum-UP-with|nghĩ ra, đưa ra (ý tưởng)|She came up with a clever solution.
+look into|pv|look-IN-too|xem xét, điều tra|I'll look into the login bug today.
+run into|pv|run-IN-too|gặp phải (vấn đề)|We ran into a problem with the database.
+carry on|pv|KAIR-ee-ON|tiếp tục|Please carry on, I'll join you later.
+back up|pv|bak-UP|sao lưu|Always back up your data before upgrading.
+sort out|pv|sort-OWT|giải quyết, sắp xếp ổn thỏa|Let's sort out the access issue first.
+circle back|pv|SUR-kl-BAK|quay lại bàn tiếp sau|Let's circle back to this after lunch.
+find out|pv|fynd-OWT|tìm hiểu, phát hiện ra|Did you find out who broke the build?
+point out|pv|poynt-OWT|chỉ ra|He pointed out a bug in my code.
+bring up|pv||nêu ra (vấn đề)|I'll bring up this issue in the standup.
+reach out|pv|reech-OWT|liên hệ|Feel free to reach out if you need help.
+work on|pv||làm, xử lý (việc gì)|I'm working on the payment module now.
+deal with|pv||xử lý, đối phó|I have to deal with a lot of emails today.
+go over|pv||xem lại, rà soát|Let's go over the plan once more.
+check in|pv||hỏi thăm tiến độ|Just checking in on the release status.
+sign up|pv||đăng ký|I signed up for an online English course.
+log in|pv||đăng nhập|I can't log in to the staging server.
+shut down|pv|shut-DOWN|tắt (máy), đóng cửa|Shut down your laptop before you leave.
+turn off|pv||tắt|Turn off notifications during the meeting.
+turn on|pv||bật|Turn on two-factor authentication, please.
+put off|pv||hoãn lại|We had to put off the release until Monday.
+call off|pv||hủy bỏ|They called off the meeting at the last minute.
+take over|pv||tiếp quản|Can you take over this ticket while I'm away?
+hand over|pv||bàn giao|Please hand over your tasks before your leave.
+break down|pv|brayk-DOWN|chia nhỏ, phân tích|Let's break down this epic into small tasks.
+wrap up|pv|rap-UP|kết thúc, hoàn tất|Let's wrap up the meeting in five minutes.
+catch up|pv||gặp nhau cập nhật tình hình|Let's catch up over coffee this week.
+keep up with|pv||theo kịp|It's hard to keep up with new frameworks.
+fill in|pv||làm thay, thế chỗ|Can you fill in for me at the meeting?
+fill out|pv||điền (đơn, biểu mẫu)|Please fill out this form by Friday.
+get back to|pv||trả lời lại sau|I'll get back to you on that by noon.
+move on|pv||chuyển sang việc khác|Let's move on to the next topic.
+clean up|pv||dọn dẹp|I need to clean up this messy code.
+set aside|pv|set-uh-SAYD|dành riêng ra|Set aside an hour for code review.
+put together|pv|put-tuh-GETH-er|tập hợp, soạn ra|I'll put together a short demo for the client.
+come across|pv|kum-uh-KROS|tình cờ thấy|I came across a great article on testing.
+end up|pv||rốt cuộc, cuối cùng thì|We ended up rewriting the whole service.
+give up|pv||bỏ cuộc, từ bỏ|Don't give up, the fix is almost done.
+pick up|pv||học được (một cách tự nhiên)|I picked up some Python on the job.
+look forward to|pv||mong đợi|I look forward to working with you.
+look up|pv||tra cứu|Look up the error code in the docs.
+get along|pv|get-uh-LONG|hòa hợp|I get along well with my teammates.
+hang out|pv||đi chơi|We often hang out after work on Fridays.
+show up|pv||xuất hiện, có mặt|Only three people showed up to the demo.
+run out of|pv||hết, cạn|We ran out of time in the sprint.
+cut down on|pv||cắt giảm|I'm trying to cut down on coffee.
+opt in|pv||chọn tham gia|Users must opt in to receive emails.
+opt out|pv||chọn không tham gia|You can opt out of the survey anytime.
+scale up|pv|skayl-UP|mở rộng quy mô|We need to scale up the servers for Tet.
+narrow down|pv|NAIR-oh-DOWN|thu hẹp lại|Let's narrow down the list to three options.
+rule out|pv|rool-OWT|loại trừ|We can rule out a network issue.
+lay off|pv||sa thải, cắt giảm nhân sự|The company laid off ten engineers.
+take on|pv||nhận việc, đảm nhận|I can't take on another project now.
+step down|pv||từ chức|Our CTO stepped down last month.
+drop by|pv||ghé qua|Drop by my desk if you have questions.
+run through|pv||lướt qua, tập dượt|Let's run through the slides once.
+go through|pv|goh-THROO|xem kỹ, rà từng phần|Let's go through the logs together.
+kick off|pv|kik-OFF|bắt đầu, khởi động|We'll kick off the project on Monday.
+sign off|pv||phê duyệt|The manager needs to sign off on this.
+lock in|pv||chốt, cố định|Let's lock in the release date today.
+spin up|pv||khởi tạo (server, máy ảo)|I'll spin up a new test server.
+roll back|pv|rohl-BAK|khôi phục bản trước|We had to roll back the last deploy.
+tear down|pv|tair-DOWN|gỡ bỏ (hạ tầng)|Tear down the test cluster after use.
+hold on|pv||chờ một chút|Hold on, let me share my screen.
+calm down|pv|kahm-DOWN|bình tĩnh lại|Calm down, we still have time to fix it.
+work out|pv||tập thể dục|I work out at the gym after work.
+get rid of|pv|get-RID-uv|loại bỏ, vứt bỏ|We should get rid of this dead code.
+fall behind|pv|fawl-bih-HYND|bị chậm, tụt lại|We're falling behind schedule.
+speed up|pv||tăng tốc|Caching can speed up the API a lot.
+slow down|pv||chậm lại|Slow down, I can't follow you.
+stand out|pv||nổi bật|Her design really stands out.
+think over|pv||cân nhắc kỹ|Let me think it over and reply tomorrow.
+count on|pv||tin cậy, trông cậy vào|You can count on me for the release.
+sum up|pv||tóm tắt|To sum up, we need two more weeks.
+pull off|pv||làm được (việc khó)|We pulled off the launch on time!
+drill down|pv|dril-DOWN|đi sâu vào chi tiết|Let's drill down into the error data.
+iron out|pv|EYE-ern-OWT|giải quyết chi tiết nhỏ|We still need to iron out a few details.
+weigh in|pv|way-IN|góp ý kiến|Does anyone want to weigh in on this?

@@ -1,0 +1,89 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27114,
+    "appName": "Từ vựng",
+    "appType": "app",
+    "version": {
+      "code": 4,
+      "name": "1.0.3"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "English vocabulary with spaced repetition"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "device:os.notification",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/remind"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Từ vựng",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Từ vựng"
+                },
+                "vi-VN": {
+                  "name": "Từ vựng"
+                }
+              }
+            }
+          ]
+        },
+        "app-service": {
+          "services": [
+            "app-service/remind"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Từ vựng"
+    },
+    "vi-VN": {
+      "appName": "Từ vựng"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

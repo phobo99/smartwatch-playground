@@ -1,0 +1,85 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27110,
+    "appName": "Pet",
+    "appType": "app",
+    "version": {
+      "code": 2,
+      "name": "1.0.1"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "A small pet whose mood follows your steps, sleep and breaks"
+  },
+  "permissions": [
+    "device:os.local_storage",
+    "data:user.hd.step",
+    "data:user.hd.sleep",
+    "data:user.hd.stand",
+    "data:user.hd.heart_rate"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "4.2",
+      "target": "4.2",
+      "minVersion": "4.2"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Pet",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Pet"
+                },
+                "vi-VN": {
+                  "name": "Pet"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Pet"
+    },
+    "vi-VN": {
+      "appName": "Pet"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

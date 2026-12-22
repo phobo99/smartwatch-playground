@@ -1,0 +1,92 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 27106,
+    "appName": "Thói quen",
+    "appType": "app",
+    "version": {
+      "code": 2,
+      "name": "1.0.1"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Daily habits with streaks, heat map and reminders"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "device:os.notification",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0",
+      "target": "3.0",
+      "minVersion": "3.0"
+    }
+  },
+  "targets": {
+    "390x450-amazfit-bip-6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/habit",
+            "page/manage",
+            "page/reminder",
+            "page/book"
+          ]
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "icon.png",
+              "preview": "preview.png",
+              "name": "Thói quen",
+              "runtime": {
+                "type": "js"
+              },
+              "i18n": {
+                "en-US": {
+                  "name": "Thói quen"
+                },
+                "vi-VN": {
+                  "name": "Thói quen"
+                }
+              }
+            }
+          ]
+        },
+        "app-service": {
+          "services": [
+            "app-service/remind"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "PamirW",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Pamir",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "PamirW64",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Thói quen"
+    },
+    "vi-VN": {
+      "appName": "Thói quen"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

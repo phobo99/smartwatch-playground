@@ -1,0 +1,17 @@
+{
+  "name": "claude-monitor",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node ../design/make-assets.mjs claude-monitor && node --no-warnings ../design/mockups.mjs claude-monitor",
+    "server": "node mac/server.mjs",
+    "setup": "node mac/setup.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "dependencies": {
+    "@zeppos/zml": "0.0.38"
+  }
+}
