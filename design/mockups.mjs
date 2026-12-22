@@ -28,7 +28,10 @@ if (!existsSync(path.join(root, 'tools/zos-stub.mjs'))) { // apps with their own
 // Mockups need every widget at once, not the first screen first.
 globalThis.drawAtOnce = true
 const mod = await import(path.join(root, 'tools/samples.mjs'))
-const samples = await mod.samples()
+const all = await mod.samples()
+// SCREENS="name,name" keeps just those screens, in that order (for README images).
+const pick = process.env.SCREENS && process.env.SCREENS.split(',')
+const samples = pick ? Object.fromEntries(pick.map((name) => [name, all[name]]).filter(([, ops]) => ops)) : all
 const draws = mod.widgets ? null : (await import(`${root}/utils/draw.js`)).createCanvas
 const shots = Object.entries(samples).map(([name, ops]) => {
   if (!draws) return { name, widgets: ops }
@@ -45,9 +48,9 @@ try {
   const jobs = []
   // The first screen called "widget" (or "widget running") becomes the preview of the swipe widget.
   const widget = shots.find(({ name }) => /^widget( running)?$/.test(name))
-  if (widget) jobs.push({ file: path.join(assets, 'preview_en-US.png'), w: 390, h: 450, tiles: [{ x: 0, y: 0, ...widget }] })
+  if (widget && !pick) jobs.push({ file: path.join(assets, 'preview_en-US.png'), w: 390, h: 450, tiles: [{ x: 0, y: 0, ...widget }] })
   if (out) {
-    const cols = 7
+    const cols = Math.min(7, shots.length)
     const tiles = []
     let y = 0
     for (let i = 0; i < shots.length; i += cols) {
@@ -61,7 +64,7 @@ try {
   const args = ['-l', 'JavaScript', path.join(import.meta.dirname, 'draw.jxa.js'), assets, path.join(tmp, 'jobs.json')]
   console.log(execFileSync('osascript', args, { maxBuffer: 1e8 }).toString().trim() || `${app}: ${shots.length} screens, all text fits`)
   // The watch picks the preview by language; Vietnamese gets the same image.
-  if (widget) copyFileSync(path.join(assets, 'preview_en-US.png'), path.join(assets, 'preview_vi-VN.png'))
+  if (widget && !pick) copyFileSync(path.join(assets, 'preview_en-US.png'), path.join(assets, 'preview_vi-VN.png'))
 } finally {
   rmSync(tmp, { recursive: true, force: true })
 }
