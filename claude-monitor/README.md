@@ -61,6 +61,44 @@ node mac/server.mjs --lan    # mở cho mạng LAN, in ra URL để dùng
 
 Lần đầu server in token; sau đó xem trong `~/.claude-monitor/token`. Đổi token: xóa file đó rồi chạy lại server. Đổi cổng: `--port=9000`. Ctrl+C để dừng.
 
+Server phải chạy suốt thì đồng hồ mới có số mới: tắt terminal là đồng hồ chỉ còn số cũ. Server chỉ đọc, cần token, và với `--lan` chỉ nghe trên IP Wi-Fi của Mac, không mở ra internet.
+
+### Chạy ngầm, không cần mở terminal (tuỳ chọn)
+
+macOS tự chạy server mỗi lần đăng nhập và bật lại nếu nó tắt. Tạo `~/Library/LaunchAgents/local.claude-monitor.plist`, thay hai đường dẫn bằng kết quả của `command -v node` và đường dẫn thật tới thư mục này:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>local.claude-monitor</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/duong/dan/toi/node</string>
+    <string>/duong/dan/toi/claude-monitor/mac/server.mjs</string>
+    <string>--lan</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/claude-monitor.log</string>
+  <key>StandardErrorPath</key><string>/tmp/claude-monitor.log</string>
+</dict>
+</plist>
+```
+
+```
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.claude-monitor.plist   # bật
+launchctl kickstart -k gui/$(id -u)/local.claude-monitor                             # chạy lại, ví dụ khi đổi mạng
+launchctl bootout gui/$(id -u)/local.claude-monitor                                  # tắt hẳn
+```
+
+Tắt server đang chạy tay trước khi bật, kẻo hai server tranh một cổng. URL nằm trong `/tmp/claude-monitor.log`.
+
+### Khi IP của Mac đổi
+
+`--lan` lấy IP Wi-Fi lúc server khởi động. Đổi mạng hoặc router cấp IP mới thì phải chạy lại server và nhập URL mới trong Zepp. Tránh bằng cách cố định IP cho Mac trong router, hoặc dùng Tailscale (xem phần dưới), cách này còn dùng được khi Mac và điện thoại không chung mạng.
+
 ## 3. Cài app và nhập cấu hình
 
 `npm install`, rồi `zeus preview` và quét QR như `terminal-face`. Trong app Zepp, mở cài đặt của Claude Monitor, nhập URL và token.
@@ -76,6 +114,10 @@ Mở app trên đồng hồ. Màn Kết nối cho biết điện thoại gọi M
 | Server đã tắt | Tailscale trả lời nhưng server thì không (HTTP 502) |
 | Phản hồi lạ | Có trả lời nhưng không đúng: sai URL hoặc cổng |
 | Mất kết nối điện thoại | Đồng hồ không hỏi được app Zepp |
+
+## Nếu chỉ thấy phiên mà không có usage
+
+Mac gửi đủ nhưng app Zepp (đã gặp trên iPhone) vẫn chạy code điện thoại của lần cài đầu, kể cả sau khi gỡ và cài lại. Màn Kết nối có dòng `ĐT <phiên bản> nhận: …`; không có dòng đó là điện thoại đang chạy code cũ. Cách đã chữa được: đổi `appId` trong `app.json` sang số mới, gỡ app cũ, cài lại và nhập lại URL, token.
 
 ## Nếu http trong LAN bị chặn
 
